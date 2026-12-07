@@ -1,0 +1,121 @@
+ProductID,ProductName,Category,UnitPrice
+1,Headphones 1,Electronics,40.64
+2,Headphones 2,Electronics,86.51
+3,Headphones 3,Electronics,267.23
+4,Headphones 4,Electronics,254.2
+5,Keyboard 1,Electronics,333.82
+6,Keyboard 2,Electronics,366.61
+7,Keyboard 3,Electronics,62.22
+8,Keyboard 4,Electronics,13.18
+9,Mouse 1,Electronics,311.89
+10,Mouse 2,Electronics,139.12
+11,Mouse 3,Electronics,283.56
+12,Mouse 4,Electronics,71.99
+13,Monitor 1,Electronics,213.72
+14,Monitor 2,Electronics,229.47
+15,Monitor 3,Electronics,265.36
+16,Monitor 4,Electronics,233.36
+17,Smartphone 1,Electronics,225.58
+18,Smartphone 2,Electronics,153.07
+19,Smartphone 3,Electronics,36.68
+20,Smartphone 4,Electronics,44.84
+21,Tablet 1,Electronics,198.03
+22,Tablet 2,Electronics,163.33
+23,Tablet 3,Electronics,234.68
+24,Tablet 4,Electronics,140.65
+25,Power Bank 1,Electronics,311.12
+26,Power Bank 2,Electronics,389.46
+27,Power Bank 3,Electronics,137.99
+28,Power Bank 4,Electronics,90.88
+29,USB Cable 1,Electronics,56.7
+30,USB Cable 2,Electronics,279.23
+31,USB Cable 3,Electronics,202.52
+32,USB Cable 4,Electronics,88.67
+33,Desk Lamp 1,Home,295.65
+34,Desk Lamp 2,Home,71.08
+35,Desk Lamp 3,Home,251.66
+36,Desk Lamp 4,Home,239.58
+37,Coffee Maker 1,Home,331.73
+38,Coffee Maker 2,Home,29.52
+39,Coffee Maker 3,Home,400.1
+40,Coffee Maker 4,Home,317.83
+41,Blender 1,Home,101.18
+42,Blender 2,Home,86.62
+43,Blender 3,Home,197.09
+44,Blender 4,Home,368.82
+45,Storage Box 1,Home,380.11
+46,Storage Box 2,Home,236.6
+47,Storage Box 3,Home,388.06
+48,Storage Box 4,Home,7.42
+49,Office Chair 1,Home,20.65
+50,Office Chair 2,Home,410.76
+51,Office Chair 3,Home,350.02
+52,Office Chair 4,Home,205.56
+53,Water Bottle 1,Home,340.36
+54,Water Bottle 2,Home,430.26
+55,Water Bottle 3,Home,348.58
+56,Water Bottle 4,Home,379.86
+57,T-Shirt 1,Fashion,343.47
+58,T-Shirt 2,Fashion,79.85
+59,T-Shirt 3,Fashion,375.94
+60,T-Shirt 4,Fashion,91.82
+61,Jeans 1,Fashion,402.21
+62,Jeans 2,Fashion,209.1
+63,Jeans 3,Fashion,306.25
+64,Jeans 4,Fashion,226.27
+65,Sneakers 1,Fashion,46.83
+66,Sneakers 2,Fashion,134.37
+67,Sneakers 3,Fashion,442.76
+68,Sneakers 4,Fashion,432.52
+69,Backpack 1,Fashion,147.62
+70,Backpack 2,Fashion,448.35
+71,Backpack 3,Fashion,381.27
+72,Backpack 4,Fashion,276.88
+73,Hoodie 1,Fashion,22.86
+74,Hoodie 2,Fashion,406.14
+75,Hoodie 3,Fashion,253.06
+76,Hoodie 4,Fashion,391.47
+77,Watch 1,Fashion,376.32
+78,Watch 2,Fashion,375.69
+79,Watch 3,Fashion,315.69
+80,Watch 4,Fashion,134.68
+81,Face Wash 1,Beauty,154.59
+82,Face Wash 2,Beauty,142.27
+83,Face Wash 3,Beauty,13.92
+84,Face Wash 4,Beauty,264.24
+85,Moisturizer 1,Beauty,315.98
+86,Moisturizer 2,Beauty,384.97
+87,Moisturizer 3,Beauty,67.37
+88,Moisturizer 4,Beauty,247.16
+89,Shampoo 1,Beauty,8.56
+90,Shampoo 2,Beauty,47.32
+91,Shampoo 3,Beauty,29.12
+92,Shampoo 4,Beauty,327.84
+93,Body Lotion 1,Beauty,41.07
+94,Body Lotion 2,Beauty,323.82
+95,Body Lotion 3,Beauty,116.08
+96,Body Lotion 4,Beauty,395.58
+97,Perfume 1,Beauty,366.85
+98,Perfume 2,Beauty,431.23
+99,Perfume 3,Beauty,398.27
+100,Perfume 4,Beauty,420.33
+101,Business Book 1,Books,387.14
+102,Business Book 2,Books,313.55
+103,Business Book 3,Books,80.77
+104,Business Book 4,Books,125.91
+105,Novel 1,Books,99.66
+106,Novel 2,Books,273.6
+107,Novel 3,Books,229.11
+108,Novel 4,Books,390.85
+109,Data Analytics Book 1,Books,428.94
+110,Data Analytics Book 2,Books,185.16
+111,Data Analytics Book 3,Books,230.33
+112,Data Analytics Book 4,Books,437.32
+113,Self Development Book 1,Books,127.93
+114,Self Development Book 2,Books,357.61
+115,Self Development Book 3,Books,105.23
+116,Self Development Book 4,Books,308.25
+117,Children Book 1,Books,117.86
+118,Children Book 2,Books,398.26
+119,Children Book 3,Books,254.86
+120,Children Book 4,Books,87.74

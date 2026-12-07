@@ -1,0 +1,2001 @@
+CustomerID,FirstName,LastName,City,CustomerSegment,SignupDate
+1001,Yusuf,Yusuf,Garowe,Small Business,08/09/24
+1002,Ismail,Adan,Bosaso,Consumer,17/08/24
+1003,Samira,Abdi,Baidoa,Small Business,24/04/24
+1004,Sara,Ibrahim,Hargeisa,Consumer,25/03/23
+1005,Maryan,Mohamed,Borama,Small Business,20/06/23
+1006,Yusuf,Jama,Baidoa,Consumer,26/05/23
+1007,Khadra,Warsame,Baidoa,Corporate,24/06/23
+1008,Sara,Abdi,Borama,Consumer,16/01/22
+1009,Sara,Ahmed,Jowhar,Consumer,31/08/22
+1010,Ahmed,Nur,Hargeisa,Consumer,30/06/24
+1011,Maryan,Nur,Borama,Small Business,31/01/24
+1012,Fatima,Ismail,Mogadishu,Consumer,06/12/23
+1013,Hodan,Ismail,Garowe,Small Business,25/04/22
+1014,Ibrahim,Farah,Borama,Consumer,01/02/23
+1015,Layla,Yusuf,Hargeisa,Consumer,29/01/23
+1016,Hodan,Warsame,Mogadishu,Consumer,03/01/25
+1017,Ayaan,Adan,Mogadishu,Corporate,04/09/24
+1018,Ibrahim,Adan,Kismayo,Small Business,31/01/25
+1019,Ibrahim,Farah,Bosaso,Corporate,24/10/22
+1020,Amal,Yusuf,Borama,Consumer,28/09/24
+1021,Hassan,Jama,Mogadishu,Consumer,27/06/22
+1022,Abdi,Ali,Garowe,Small Business,24/08/24
+1023,Samira,Jama,Borama,Consumer,11/11/22
+1024,Samira,Ibrahim,Garowe,Small Business,28/11/24
+1025,Khadra,Abdi,Jowhar,Corporate,16/09/22
+1026,Ibrahim,Omar,Baidoa,Small Business,07/01/22
+1027,Ismail,Adan,Kismayo,Small Business,18/02/22
+1028,Fatima,Nur,mogadishu,Consumer,10/06/22
+1029,Omar,Yusuf,Garowe,Consumer,25/06/22
+1030,Khadra,Jama,Hargeisa,Corporate,22/10/24
+1031,Yusuf,Omar,Garowe,Consumer,27/09/24
+1032,Adam,Ibrahim,Hargeisa,Small Business,31/03/23
+1033,Yusuf,Mohamed,Borama,Small Business,03/10/22
+1034,Mohamed,Ahmed,Mogadishu,Consumer,13/05/23
+1035,Ahmed,Abdi,Garowe,Corporate,07/11/23
+1036,Ali,Ibrahim,Bosaso,Consumer,17/11/24
+1037,Mohamed,Ibrahim,Garowe,Consumer,21/10/24
+1038,Adam,Jama,Jowhar,Consumer,25/02/22
+1039,Hodan,Ali,Bosaso,Consumer,01/07/23
+1040,Ismail,Farah,Mogadishu,Consumer,09/02/25
+1041,Samira,Adan,Jowhar,Consumer,05/02/22
+1042,Yusuf,Ahmed,Garowe,Consumer,15/03/23
+1043,Ibrahim,Abdi,Hargeisa,Corporate,18/08/23
+1044,Maryan,Mohamed,Garowe,Consumer,03/11/22
+1045,Samira,Mohamed,Kismayo,Consumer,11/09/23
+1046,Fatima,Hassan,Borama,Corporate,06/02/25
+1047,Ali,Ibrahim,Baidoa,Consumer,23/12/22
+1048,Amal,Yusuf,Hargeisa,Consumer,30/06/22
+1049,Ahmed,Ali,Kismayo,Consumer,09/03/22
+1050,Mohamed,Ahmed,Bosaso,Consumer,19/10/22
+1051,Maryan,Jama,Borama,Consumer,23/11/23
+1052,Ahmed,Mohamed,Mogadishu,Corporate,30/06/22
+1053,Hodan,Abdi,Hargeisa,Consumer,10/03/23
+1054,Layla,Hassan,Baidoa,Consumer,02/07/24
+1055,Hassan,Nur,Borama,Consumer,07/03/22
+1056,Ahmed,Adan,Bosaso,Consumer,10/11/24
+1057,Mohamed,Abdi,Jowhar,Small Business,19/01/23
+1058,Ibrahim,Ali,Jowhar,Small Business,08/02/22
+1059,Hodan,Yusuf,Baidoa,Small Business,01/04/24
+1060,Hassan,Hassan,Mogadishu,Consumer,25/08/23
+1061,Ahmed,Nur,Mogadishu,Corporate,24/02/24
+1062,Ali,Hassan,Bosaso,Small Business,02/11/23
+1063,Abdi,Farah,Hargeisa,Small Business,01/01/25
+1064,Samira,Ahmed,Bosaso,Consumer,24/04/23
+1065,Maryan,Hassan,Garowe,Consumer,15/07/23
+1066,Ali,Osman,Mogadishu,Consumer,11/04/22
+1067,Maryan,Farah,Borama,Small Business,29/05/23
+1068,Abdi,Farah,Garowe,Consumer,25/06/22
+1069,Nadia,Ali,Jowhar,Consumer,26/08/22
+1070,Mohamed,Osman,Jowhar,Small Business,28/06/24
+1071,Samira,Omar,Kismayo,Small Business,18/12/24
+1072,Nadia,Abdi,Baidoa,Corporate,27/01/25
+1073,Adam,Adan,Garowe,Consumer,20/05/24
+1074,Samira,Yusuf,Baidoa,Small Business,10/05/23
+1075,Nadia,Warsame,Bosaso,Consumer,04/08/24
+1076,Ayaan,Abdi,Garowe,Consumer,25/01/24
+1077,Yusuf,Hassan,Bosaso,Consumer,30/07/22
+1078,Adam,Yusuf,Kismayo,Consumer,20/02/25
+1079,Ayaan,Mohamed,Mogadishu,Consumer,20/05/22
+1080,Ibrahim,Omar,Jowhar,Small Business,25/06/23
+1081,Maryan,Mohamed,Kismayo,Consumer,27/09/22
+1082,Sara,Osman,Jowhar,Small Business,01/11/24
+1083,Khadra,Ismail,Mogadishu,Consumer,21/05/23
+1084,Amal,Mohamed,Bosaso,Consumer,03/02/25
+1085,Maryan,Jama,Mogadishu,Consumer,01/02/22
+1086,Fatima,Ahmed,Jowhar,Consumer,02/01/25
+1087,Fatima,Abdi,Jowhar,Consumer,09/04/25
+1088,Ayaan,Warsame,Baidoa,Consumer,28/12/24
+1089,Omar,Jama,Borama,Consumer,23/03/24
+1090,Hassan,Ismail,Kismayo,Consumer,28/12/22
+1091,Yusuf,Ali,Garowe,Consumer,17/07/24
+1092,Adam,Warsame,Jowhar,Corporate,10/04/22
+1093,Yusuf,Mohamed,Kismayo,Consumer,09/01/22
+1094,Adam,Hassan,Baidoa,Small Business,28/11/23
+1095,Maryan,Nur,Mogadishu,Small Business,18/11/24
+1096,Ibrahim,Omar,Baidoa,Corporate,11/02/25
+1097,Hodan,Adan,Hargeisa,Small Business,07/04/23
+1098,Ayaan,Ibrahim,Hargeisa,Consumer,09/07/24
+1099,Abdi,Warsame,Garowe,Small Business,12/03/25
+1100,Omar,Adan,Baidoa,Small Business,25/01/23
+1101,Fatima,Adan,Bosaso,Consumer,24/09/23
+1102,Ibrahim,Mohamed,Garowe,Consumer,13/11/23
+1103,Maryan,Omar,Bosaso,Consumer,06/06/22
+1104,Fatima,Yusuf,Garowe,Small Business,01/12/22
+1105,Ayaan,Abdi,Hargeisa,Small Business,17/09/22
+1106,Fatima,Adan,Garowe,Consumer,23/03/22
+1107,Omar,Farah,Hargeisa,Consumer,24/01/24
+1108,Samira,Ismail,Jowhar,Consumer,10/04/25
+1109,Ali,Ahmed,Mogadishu,Consumer,21/12/23
+1110,Fatima,Omar,Bosaso,Corporate,16/03/22
+1111,Ayaan,Hassan,Baidoa,Consumer,18/09/23
+1112,Omar,Osman,Jowhar,Consumer,03/03/22
+1113,Ali,Hassan,Jowhar,Consumer,23/05/24
+1114,Yusuf,Omar,Garowe,Small Business,16/11/22
+1115,Adam,Hassan,Hargeisa,Consumer,12/04/22
+1116,Samira,Adan,Kismayo,Small Business,23/05/24
+1117,Samira,Abdi,Bosaso,Consumer,11/08/24
+1118,Hassan,Hassan,Jowhar,Consumer,12/09/22
+1119,Nadia,Warsame,Garowe,Consumer,24/07/23
+1120,Khadra,Farah,Borama,Consumer,22/04/22
+1121,Yusuf,Hassan,Mogadishu,Consumer,11/09/24
+1122,Amal,Farah,Mogadishu,Corporate,24/09/24
+1123,Ismail,Nur,Kismayo,Small Business,06/04/23
+1124,Ahmed,Mohamed,Hargeisa,Corporate,09/12/23
+1125,Omar,Ali,Garowe,Consumer,05/06/24
+1126,Yusuf,Abdi,Bosaso,Corporate,20/01/25
+1127,Nadia,Ismail,Hargeisa,Consumer,11/12/24
+1128,Samira,Adan,Mogadishu,Consumer,04/06/23
+1129,Sara,Ali,Hargeisa,Consumer,22/03/24
+1130,Ahmed,Adan,Mogadishu,Consumer,26/01/25
+1131,Nadia,Mohamed,Hargeisa,Small Business,24/08/22
+1132,Yusuf,Adan,Kismayo,Consumer,15/07/24
+1133,Khadra,Nur,Baidoa,Consumer,11/07/23
+1134,Hodan,Abdi,Kismayo,Consumer,11/10/23
+1135,Hassan,Omar,Kismayo,Consumer,22/08/22
+1136,Nadia,Omar,Baidoa,Consumer,21/11/24
+1137,Layla,Farah,Baidoa,Consumer,02/08/23
+1138,Ibrahim,Mohamed,Jowhar,Small Business,26/06/23
+1139,Ibrahim,Farah,Jowhar,Small Business,24/04/22
+1140,Ismail,Nur,Garowe,Consumer,23/07/22
+1141,Sara,Ahmed,Bosaso,Consumer,18/11/24
+1142,Yusuf,Hassan,Bosaso,Consumer,05/10/23
+1143,Ayaan,Ibrahim,Garowe,Small Business,19/04/23
+1144,Ayaan,Ahmed,Kismayo,Consumer,28/11/23
+1145,Ismail,Hassan,Kismayo,Consumer,10/09/22
+1146,Nadia,Abdi,Mogadishu,Consumer,23/06/24
+1147,Adam,Farah,Mogadishu,Consumer,21/01/23
+1148,Fatima,Ismail,Bosaso,Consumer,03/03/22
+1149,Yusuf,Abdi,Garowe,Small Business,30/05/23
+1150,Layla,Nur,Borama,Consumer,06/03/23
+1151,Maryan,Jama,Jowhar,Consumer,03/08/23
+1152,Adam,Jama,Borama,Small Business,10/03/25
+1153,Omar,Jama,Garowe,Small Business,13/01/24
+1154,Ayaan,Nur,Mogadishu,Consumer,06/11/23
+1155,Khadra,Ismail,Bosaso,Consumer,07/11/22
+1156,Hassan,Adan,Bosaso,Consumer,16/04/23
+1157,Ibrahim,Abdi,Mogadishu,Corporate,19/03/24
+1158,Samira,Hassan,Borama,Consumer,21/06/22
+1159,Adam,Nur,Hargeisa,Corporate,30/07/23
+1160,Ismail,Jama,Hargeisa,Small Business,31/01/22
+1161,Amal,Ismail,Mogadishu,Consumer,16/02/22
+1162,Amal,Mohamed,Hargeisa,Consumer,10/05/22
+1163,Ismail,Nur,Baidoa,Consumer,18/12/22
+1164,Ibrahim,Osman,Garowe,Consumer,04/09/24
+1165,Yusuf,Adan,Garowe,Consumer,27/02/22
+1166,Hodan,Hassan,Mogadishu,Small Business,03/02/25
+1167,Fatima,Jama,Kismayo,Corporate,22/03/24
+1168,Amal,Yusuf,Jowhar,Consumer,07/02/24
+1169,Omar,Omar,Borama,Small Business,14/11/23
+1170,Amal,Ismail,Mogadishu,Consumer,31/03/25
+1171,Amal,Omar,Hargeisa,Consumer,23/09/24
+1172,Amal,Ahmed,Borama,Consumer,13/10/22
+1173,Hodan,Omar,Kismayo,Consumer,30/12/24
+1174,Hodan,Hassan,Hargeisa,Corporate,04/06/24
+1175,Omar,Warsame,Bosaso,Small Business,01/02/23
+1176,Ayaan,Farah,Jowhar,Consumer,26/01/22
+1177,Ayaan,Hassan,Baidoa,Consumer,09/11/22
+1178,Khadra,Adan,Hargeisa,Consumer,06/05/22
+1179,Hodan,Osman,Baidoa,Consumer,21/03/24
+1180,Ibrahim,Hassan,Borama,Small Business,07/07/22
+1181,Layla,Nur,Baidoa,Small Business,29/11/23
+1182,Ahmed,Ismail,Borama,Consumer,20/03/24
+1183,Sara,Ibrahim,Borama,Consumer,17/12/23
+1184,Amal,Ismail,Borama,Consumer,26/03/23
+1185,Layla,Farah,Borama,Consumer,07/06/23
+1186,Omar,Yusuf,Borama,Consumer,12/09/24
+1187,Ismail,Omar,Hargeisa,Consumer,20/10/23
+1188,Hodan,Farah,Borama,Small Business,20/08/23
+1189,Layla,Omar,Hargeisa,Small Business,10/04/22
+1190,Sara,Ahmed,Borama,Consumer,08/09/23
+1191,Abdi,Farah,Baidoa,Consumer,05/08/24
+1192,Abdi,Jama,Bosaso,Consumer,10/07/23
+1193,Ayaan,Adan,Borama,Consumer,05/10/22
+1194,Adam,Adan,Kismayo,Small Business,06/05/23
+1195,Layla,Omar,Borama,Consumer,12/09/22
+1196,Abdi,Yusuf,Borama,Consumer,16/01/23
+1197,Fatima,Jama,Baidoa,Consumer,10/06/24
+1198,Ismail,Ali,Jowhar,Small Business,26/06/23
+1199,Ahmed,Abdi,Garowe,Consumer,04/04/24
+1200,Khadra,Abdi,Baidoa,Consumer,28/05/24
+1201,Fatima,Yusuf,Kismayo,Consumer,12/02/25
+1202,Khadra,Ibrahim,Garowe,Small Business,08/10/22
+1203,Ismail,Ali,Mogadishu,Corporate,12/02/24
+1204,Yusuf,Ahmed,Mogadishu,Consumer,22/04/24
+1205,Ismail,Yusuf,Jowhar,Small Business,20/12/23
+1206,Adam,Jama,Kismayo,Corporate,24/11/22
+1207,Ayaan,Abdi,Baidoa,Corporate,30/07/22
+1208,Maryan,Nur,Hargeisa,Consumer,28/12/23
+1209,Yusuf,Abdi,Kismayo,Consumer,11/07/24
+1210,Mohamed,Abdi,Bosaso,Consumer,06/07/23
+1211,Maryan,Jama,Garowe,Small Business,26/01/22
+1212,Ayaan,Mohamed,Garowe,Consumer,27/01/22
+1213,Sara,Yusuf,Borama,Small Business,03/12/23
+1214,Mohamed,Hassan,Mogadishu,Consumer,11/01/25
+1215,Hassan,Ismail,Jowhar,Small Business,13/11/23
+1216,Fatima,Ahmed,Garowe,Small Business,17/02/23
+1217,Yusuf,Abdi,Kismayo,Consumer,16/06/22
+1218,Abdi,Ismail,Garowe,Small Business,18/06/22
+1219,Abdi,Adan,Jowhar,Consumer,17/08/22
+1220,Ismail,Nur,Jowhar,Small Business,02/01/23
+1221,Amal,Omar,Jowhar,Consumer,12/06/23
+1222,Hodan,Yusuf,Kismayo,Consumer,01/03/24
+1223,Ayaan,Osman,Hargeisa,Corporate,08/06/23
+1224,Abdi,Jama,Borama,Consumer,31/12/24
+1225,Ibrahim,Mohamed,Mogadishu,Small Business,16/04/22
+1226,Omar,Adan,Garowe,Consumer,02/01/24
+1227,Omar,Yusuf,Kismayo,Consumer,22/08/24
+1228,Adam,Ahmed,Baidoa,Consumer,13/05/22
+1229,Adam,Nur,Mogadishu,Consumer,18/06/23
+1230,Fatima,Mohamed,Hargeisa,Consumer,01/09/24
+1231,Khadra,Ahmed,Kismayo,Consumer,26/09/22
+1232,Abdi,Adan,Bosaso,Consumer,04/11/23
+1233,Abdi,Yusuf,Bosaso,Consumer,01/03/24
+1234,Fatima,Hassan,Borama,Corporate,18/01/22
+1235,Ismail,Adan,Borama,Corporate,27/04/22
+1236,Ayaan,Osman,Hargeisa,Consumer,08/03/24
+1237,Ismail,Ahmed,Hargeisa,Small Business,13/03/25
+1238,Sara,Mohamed,Borama,Consumer,05/07/23
+1239,Amal,Mohamed,Garowe,Small Business,17/07/24
+1240,Maryan,Ismail,Garowe,Small Business,23/01/24
+1241,Ahmed,Ahmed,Kismayo,Corporate,26/02/23
+1242,Layla,Warsame,Baidoa,Consumer,08/10/23
+1243,Maryan,Yusuf,Kismayo,Small Business,12/07/23
+1244,Ismail,Warsame,Baidoa,Consumer,19/02/22
+1245,Fatima,Ibrahim,Hargeisa,Corporate,09/11/23
+1246,Abdi,Yusuf,Mogadishu,Consumer,16/04/22
+1247,Fatima,Ahmed,Kismayo,Consumer,20/10/23
+1248,Mohamed,Ali,Kismayo,Small Business,31/12/24
+1249,Ali,Nur,Baidoa,Small Business,14/09/24
+1250,Mohamed,Ahmed,Jowhar,Consumer,21/04/24
+1251,Hodan,Warsame,Hargeisa,Corporate,22/03/23
+1252,Fatima,Hassan,Hargeisa,Consumer,11/03/22
+1253,Abdi,Nur,Bosaso,Consumer,30/05/22
+1254,Adam,Ahmed,Jowhar,Consumer,13/02/24
+1255,Ahmed,Ahmed,Baidoa,Consumer,27/01/25
+1256,Ayaan,Hassan,Hargeisa,Consumer,01/08/24
+1257,Ahmed,Ahmed,Jowhar,Consumer,31/03/23
+1258,Ayaan,Nur,Borama,Consumer,01/02/25
+1259,Ali,Abdi,Jowhar,Consumer,03/08/24
+1260,Abdi,Ali,Garowe,Consumer,24/08/23
+1261,Ismail,Omar,Bosaso,Small Business,15/10/23
+1262,Maryan,Ali,Borama,Small Business,26/12/23
+1263,Yusuf,Jama,Mogadishu,Consumer,21/08/22
+1264,Fatima,Osman,Kismayo,Consumer,08/09/22
+1265,Amal,Ismail,Bosaso,Consumer,20/03/22
+1266,Ayaan,Ahmed,Mogadishu,Consumer,11/12/24
+1267,Abdi,Abdi,Kismayo,Small Business,16/06/24
+1268,Ibrahim,Yusuf,Garowe,Consumer,09/07/24
+1269,Khadra,Ahmed,Jowhar,Consumer,20/02/24
+1270,Ali,Warsame,Hargeisa,Consumer,14/08/22
+1271,Layla,Adan,Borama,Consumer,10/12/24
+1272,Layla,Abdi,Baidoa,Small Business,23/11/24
+1273,Nadia,Hassan,Borama,Corporate,13/03/24
+1274,Khadra,Abdi,Garowe,Consumer,12/01/24
+1275,Maryan,Jama,Mogadishu,Consumer,11/05/22
+1276,Hodan,Hassan,Baidoa,Small Business,19/10/24
+1277,Ayaan,Ibrahim,Hargeisa,Corporate,24/09/23
+1278,Samira,Omar,Garowe,Consumer,17/04/24
+1279,Ayaan,Farah,Baidoa,Consumer,29/01/24
+1280,Omar,Nur,Garowe,Consumer,05/12/23
+1281,Abdi,Abdi,Jowhar,Consumer,12/05/23
+1282,Khadra,Nur,Garowe,Consumer,19/11/22
+1283,Ahmed,Mohamed,Hargeisa,Consumer,07/09/23
+1284,Fatima,Warsame,Bosaso,Consumer,25/11/22
+1285,Amal,Ahmed,Kismayo,Consumer,13/05/22
+1286,Amal,Warsame,Baidoa,Small Business,14/04/24
+1287,Ibrahim,Nur,Jowhar,Consumer,13/10/23
+1288,Ali,Ali,Hargeisa,Consumer,01/05/22
+1289,Layla,Farah,Garowe,Consumer,29/08/23
+1290,Fatima,Ali,Jowhar,Consumer,22/08/24
+1291,Adam,Ibrahim,Hargeisa,Corporate,09/05/22
+1292,Omar,Farah,Bosaso,Consumer,19/01/25
+1293,Amal,Farah,Jowhar,Consumer,29/01/22
+1294,Ali,Ali,Jowhar,Small Business,23/12/23
+1295,Fatima,Hassan,Kismayo,Consumer,29/11/22
+1296,Ayaan,Jama,Borama,Corporate,27/02/25
+1297,Ismail,Nur,Baidoa,Consumer,11/04/25
+1298,Ayaan,Ali,Kismayo,Consumer,01/08/24
+1299,Fatima,Warsame,Mogadishu,Consumer,13/11/24
+1300,Mohamed,Hassan,Baidoa,Consumer,27/01/25
+1301,Hassan,Warsame,Kismayo,Small Business,22/12/22
+1302,Fatima,Jama,Garowe,Small Business,19/05/22
+1303,Maryan,Ibrahim,Baidoa,Consumer,12/04/25
+1304,Ali,Ahmed,Baidoa,Consumer,29/01/22
+1305,Mohamed,Jama,Hargeisa,Small Business,19/07/24
+1306,Samira,Osman,Garowe,Corporate,11/05/23
+1307,Hodan,Yusuf,Mogadishu,Consumer,10/10/24
+1308,Hassan,Hassan,Borama,Consumer,17/10/23
+1309,Hodan,Ibrahim,Jowhar,Consumer,07/04/24
+1310,Amal,Osman,Bosaso,Small Business,17/12/22
+1311,Maryan,Mohamed,Kismayo,Consumer,08/07/23
+1312,Ayaan,Ibrahim,Hargeisa,Consumer,26/10/22
+1313,Adam,Ali,Kismayo,Small Business,05/03/22
+1314,Sara,Ismail,Mogadishu,Consumer,25/01/24
+1315,Abdi,Ali,Jowhar,Consumer,09/02/24
+1316,Yusuf,Jama,Mogadishu,Consumer,13/04/24
+1317,Hassan,Yusuf,Baidoa,Consumer,15/06/22
+1318,Fatima,Ibrahim,Bosaso,Consumer,21/05/23
+1319,Mohamed,Nur,Mogadishu,Consumer,03/03/24
+1320,Nadia,Omar,Kismayo,Consumer,12/04/24
+1321,Yusuf,Ahmed,Garowe,Consumer,07/05/24
+1322,Ahmed,Jama,Garowe,Small Business,16/03/24
+1323,Nadia,Ali,Baidoa,Small Business,18/03/25
+1324,Ismail,Yusuf,Borama,Consumer,31/01/24
+1325,Ayaan,Ahmed,Kismayo,Consumer,12/04/24
+1326,Maryan,Ibrahim,Kismayo,Consumer,10/10/22
+1327,Ali,Nur,Mogadishu,Consumer,14/01/23
+1328,Abdi,Ibrahim,Bosaso,Consumer,17/07/22
+1329,Ali,Farah,Kismayo,Small Business,11/10/24
+1330,Ibrahim,Yusuf,Hargeisa,Consumer,20/10/24
+1331,Khadra,Osman,Borama,Consumer,10/07/23
+1332,Samira,Ali,Mogadishu,Consumer,22/12/22
+1333,Hodan,Nur,Hargeisa,Small Business,06/11/24
+1334,Hodan,Omar,Baidoa,Consumer,01/10/23
+1335,Khadra,Ibrahim,Garowe,Consumer,14/01/23
+1336,Amal,Omar,Baidoa,Consumer,11/11/23
+1337,Ismail,Ibrahim,Garowe,Small Business,21/05/23
+1338,Hassan,Ali,Baidoa,Small Business,17/06/24
+1339,Layla,Ahmed,Kismayo,Consumer,17/03/22
+1340,Samira,Abdi,Hargeisa,Consumer,19/08/22
+1341,Sara,Ahmed,Garowe,Consumer,19/08/24
+1342,Omar,Ibrahim,Mogadishu,Consumer,29/10/22
+1343,Ayaan,Warsame,Hargeisa,Small Business,27/12/23
+1344,Maryan,Ismail,Mogadishu,Small Business,03/08/22
+1345,Ibrahim,Adan,Hargeisa,Small Business,27/03/25
+1346,Ibrahim,Abdi,Hargeisa,Small Business,10/03/22
+1347,Omar,Osman,Baidoa,Consumer,28/01/23
+1348,Yusuf,Abdi,Garowe,Consumer,13/01/25
+1349,Ahmed,Ismail,Garowe,Small Business,24/09/22
+1350,Layla,Omar,Bosaso,Consumer,28/12/24
+1351,Nadia,Yusuf,Hargeisa,Small Business,03/09/23
+1352,Ismail,Omar,Kismayo,Consumer,05/10/24
+1353,Samira,Jama,Kismayo,Consumer,19/08/24
+1354,Fatima,Omar,Mogadishu,Corporate,29/12/23
+1355,Maryan,Osman,Mogadishu,Consumer,04/11/23
+1356,Ismail,Warsame,Baidoa,Corporate,27/02/23
+1357,Abdi,Ahmed,Hargeisa,Corporate,12/04/25
+1358,Nadia,Ahmed,Mogadishu,Small Business,25/04/22
+1359,Mohamed,Adan,Mogadishu,Small Business,08/08/22
+1360,Hassan,Mohamed,Borama,Consumer,31/01/22
+1361,Khadra,Ibrahim,Hargeisa,Small Business,27/02/25
+1362,Amal,Warsame,Jowhar,Consumer,09/09/23
+1363,Khadra,Mohamed,Baidoa,Consumer,23/06/23
+1364,Omar,Ismail,Mogadishu,Consumer,09/01/24
+1365,Adam,Jama,Baidoa,Consumer,22/10/24
+1366,Ibrahim,Ali,Garowe,Consumer,20/05/24
+1367,Ayaan,Ismail,Baidoa,Consumer,11/04/22
+1368,Ayaan,Ibrahim,Jowhar,Consumer,17/12/24
+1369,Samira,Ibrahim,Kismayo,Small Business,23/11/23
+1370,Hodan,Farah,Jowhar,Consumer,29/07/24
+1371,Abdi,Farah,Kismayo,Corporate,07/12/22
+1372,Maryan,Hassan,Baidoa,Small Business,10/05/24
+1373,Nadia,Ismail,Kismayo,Small Business,09/11/24
+1374,Ayaan,Hassan,Garowe,Consumer,07/02/22
+1375,Abdi,Omar,Hargeisa,Small Business,22/10/23
+1376,Yusuf,Ali,Kismayo,Consumer,16/07/24
+1377,Omar,Abdi,Kismayo,Small Business,15/11/24
+1378,Fatima,Adan,Baidoa,Consumer,30/03/23
+1379,Ibrahim,Abdi,Garowe,Small Business,07/01/24
+1380,Abdi,Adan,Bosaso,Corporate,29/03/24
+1381,Khadra,Farah,Bosaso,Consumer,12/02/24
+1382,Omar,Farah,Bosaso,Consumer,13/01/22
+1383,Ali,Farah,Bosaso,Small Business,03/07/24
+1384,Omar,Warsame,Hargeisa,Consumer,09/07/24
+1385,Samira,Yusuf,Jowhar,Small Business,04/04/24
+1386,Amal,Adan,Baidoa,Consumer,06/01/23
+1387,Ali,Ismail,Baidoa,Consumer,28/11/22
+1388,Ismail,Hassan,Borama,Corporate,18/09/22
+1389,Omar,Warsame,Garowe,Small Business,28/11/23
+1390,Ibrahim,Ahmed,Bosaso,Small Business,18/11/23
+1391,Abdi,Abdi,Hargeisa,Consumer,07/08/24
+1392,Abdi,Jama,Garowe,Small Business,22/01/23
+1393,Yusuf,Osman,Bosaso,Consumer,31/03/24
+1394,Ahmed,Ibrahim,Hargeisa,Consumer,13/04/23
+1395,Ayaan,Hassan,Garowe,Small Business,10/03/22
+1396,Omar,Mohamed,Baidoa,Consumer,01/02/25
+1397,Hassan,Nur,Baidoa,Consumer,30/03/25
+1398,Omar,Ahmed,Jowhar,Consumer,19/07/22
+1399,Ahmed,Ismail,Mogadishu,Small Business,04/08/22
+1400,Hodan,Jama,Jowhar,Consumer,31/07/22
+1401,Ismail,Hassan,Kismayo,Small Business,23/05/23
+1402,Hassan,Osman,Jowhar,Consumer,16/01/22
+1403,Khadra,Warsame,Bosaso,Consumer,02/06/24
+1404,Ayaan,Ismail,Borama,Small Business,28/11/22
+1405,Omar,Ali,Garowe,Consumer,18/12/23
+1406,Nadia,Ibrahim,Borama,Consumer,05/07/23
+1407,Ahmed,Hassan,Mogadishu,Consumer,30/07/24
+1408,Abdi,Yusuf,Kismayo,Consumer,13/09/22
+1409,Abdi,Farah,Garowe,Small Business,18/09/24
+1410,Hodan,Farah,Hargeisa,Consumer,29/12/23
+1411,Amal,Ibrahim,Bosaso,Small Business,29/05/24
+1412,Ismail,Osman,Kismayo,Consumer,25/03/24
+1413,Ibrahim,Adan,Baidoa,Consumer,10/04/25
+1414,Mohamed,Jama,Mogadishu,Corporate,11/10/23
+1415,Fatima,Warsame,Kismayo,Consumer,26/09/24
+1416,Ayaan,Farah,Bosaso,Consumer,16/04/23
+1417,Ayaan,Hassan,Jowhar,Consumer,21/11/23
+1418,Khadra,Mohamed,Kismayo,Consumer,01/12/23
+1419,Sara,Abdi,Jowhar,Consumer,22/05/23
+1420,Omar,Adan,Bosaso,Consumer,18/09/24
+1421,Ibrahim,Abdi,Baidoa,Consumer,06/10/24
+1422,Fatima,Ahmed,Garowe,Consumer,14/03/24
+1423,Ayaan,Jama,Hargeisa,Consumer,10/04/24
+1424,Ayaan,Omar,Baidoa,Consumer,02/08/22
+1425,Maryan,Adan,Jowhar,Consumer,18/06/22
+1426,Hassan,Ali,Jowhar,Small Business,04/09/24
+1427,Sara,Ibrahim,Hargeisa,Corporate,26/05/22
+1428,Ibrahim,Ahmed,Garowe,Consumer,31/05/23
+1429,Nadia,Omar,Kismayo,Small Business,18/01/25
+1430,Ibrahim,Warsame,Hargeisa,Consumer,29/03/23
+1431,Ali,Adan,Mogadishu,Consumer,01/03/22
+1432,Hodan,Yusuf,Mogadishu,Consumer,12/06/23
+1433,Khadra,Yusuf,Bosaso,Consumer,20/10/24
+1434,Mohamed,Ali,Baidoa,Consumer,19/04/23
+1435,Fatima,Jama,Jowhar,Consumer,27/01/24
+1436,Amal,Farah,Garowe,Consumer,21/02/24
+1437,Maryan,Ismail,Bosaso,Corporate,07/01/25
+1438,Hassan,Hassan,Baidoa,Consumer,09/03/23
+1439,Hodan,Ahmed,Baidoa,Consumer,22/03/25
+1440,Khadra,Nur,Bosaso,Small Business,05/02/23
+1441,Adam,Adan,Borama,Consumer,26/02/22
+1442,Yusuf,Ahmed,Baidoa,Consumer,29/09/24
+1443,Ahmed,Adan,Borama,Small Business,05/07/22
+1444,Mohamed,Ibrahim,Mogadishu,Corporate,02/02/23
+1445,Nadia,Adan,Mogadishu,Small Business,28/08/23
+1446,Sara,Ibrahim,Baidoa,Small Business,27/02/24
+1447,Ahmed,Adan,Mogadishu,Small Business,07/06/22
+1448,Ahmed,Yusuf,Garowe,Corporate,12/08/23
+1449,Hassan,Yusuf,Borama,Consumer,11/04/23
+1450,Omar,Jama,Borama,Consumer,22/03/23
+1451,Adam,Osman,Baidoa,Consumer,11/03/24
+1452,Fatima,Mohamed,Mogadishu,Consumer,01/01/25
+1453,Amal,Mohamed,Hargeisa,Small Business,17/07/24
+1454,Fatima,Osman,Jowhar,Consumer,17/01/22
+1455,Abdi,Farah,Bosaso,Consumer,01/01/24
+1456,Ahmed,Mohamed,Bosaso,Consumer,22/11/22
+1457,Mohamed,Jama,Borama,Small Business,21/09/24
+1458,Amal,Nur,Baidoa,Consumer,05/09/23
+1459,Yusuf,Nur,Baidoa,Small Business,30/06/23
+1460,Omar,Hassan,Garowe,Consumer,19/08/23
+1461,Ibrahim,Hassan,Kismayo,Consumer,09/07/24
+1462,Amal,Nur,Jowhar,Consumer,21/04/24
+1463,Nadia,Ahmed,Kismayo,Consumer,10/12/22
+1464,Fatima,Ismail,Borama,Small Business,08/05/24
+1465,Adam,Abdi,Bosaso,Corporate,21/03/23
+1466,Amal,Osman,Garowe,Consumer,10/08/22
+1467,Amal,Hassan,Garowe,Consumer,15/08/23
+1468,Ismail,Ismail,Garowe,Consumer,27/10/24
+1469,Abdi,Ismail,Borama,Small Business,14/10/24
+1470,Nadia,Omar,Kismayo,Small Business,16/01/22
+1471,Khadra,Yusuf,Bosaso,Consumer,08/06/23
+1472,Amal,Ibrahim,Garowe,Consumer,13/03/24
+1473,Ahmed,Jama,Bosaso,Small Business,21/01/22
+1474,Ibrahim,Nur,Mogadishu,Consumer,16/08/22
+1475,Adam,Mohamed,Baidoa,Consumer,04/10/24
+1476,Khadra,Osman,Baidoa,Consumer,19/03/24
+1477,Ibrahim,Ahmed,Bosaso,Consumer,03/03/25
+1478,Adam,Nur,Hargeisa,Small Business,08/02/23
+1479,Yusuf,Ali,Hargeisa,Corporate,25/12/24
+1480,Ali,Ibrahim,Borama,Consumer,13/03/23
+1481,Ismail,Omar,Borama,Consumer,08/04/24
+1482,Khadra,Ismail,Baidoa,Consumer,22/07/24
+1483,Samira,Mohamed,Mogadishu,Consumer,16/09/22
+1484,Abdi,Omar,Jowhar,Consumer,13/04/22
+1485,Omar,Yusuf,Kismayo,Consumer,19/09/24
+1486,Fatima,Nur,Kismayo,Consumer,08/02/24
+1487,Ibrahim,Adan,Borama,Consumer,29/01/25
+1488,Ismail,Yusuf,Mogadishu,Consumer,23/03/24
+1489,Ahmed,Jama,Borama,Consumer,14/08/22
+1490,Abdi,Ismail,Jowhar,Consumer,31/07/24
+1491,Yusuf,Farah,Kismayo,Consumer,08/04/23
+1492,Nadia,Ahmed,Bosaso,Corporate,25/08/22
+1493,Hassan,Ismail,Borama,Consumer,15/11/24
+1494,Yusuf,Ibrahim,Garowe,Consumer,18/02/25
+1495,Ali,Warsame,Bosaso,Small Business,21/05/23
+1496,Omar,Warsame,Jowhar,Corporate,24/03/24
+1497,Fatima,Ibrahim,Jowhar,Consumer,06/02/24
+1498,Sara,Ali,Borama,Small Business,26/09/23
+1499,Sara,Jama,Baidoa,Consumer,17/09/24
+1500,Mohamed,Ahmed,Borama,Consumer,10/09/23
+1501,Samira,Omar,Baidoa,Consumer,30/09/22
+1502,Ibrahim,Ali,Jowhar,Small Business,20/08/22
+1503,Adam,Abdi,Mogadishu,Small Business,07/02/24
+1504,Hassan,Ibrahim,Jowhar,Consumer,11/05/23
+1505,Ibrahim,Omar,Kismayo,Consumer,13/11/24
+1506,Amal,Warsame,Bosaso,Consumer,06/02/25
+1507,Layla,Hassan,Bosaso,Consumer,17/05/23
+1508,Yusuf,Osman,Hargeisa,Consumer,25/01/22
+1509,Ali,Farah,Hargeisa,Small Business,15/10/22
+1510,Nadia,Warsame,Jowhar,Small Business,04/12/22
+1511,Maryan,Ahmed,Kismayo,Small Business,26/11/24
+1512,Hassan,Adan,Hargeisa,Small Business,17/05/22
+1513,Adam,Yusuf,Bosaso,Consumer,23/05/23
+1514,Mohamed,Osman,Borama,Small Business,15/08/22
+1515,Hodan,Osman,Mogadishu,Consumer,16/11/22
+1516,Omar,Hassan,Mogadishu,Consumer,04/07/24
+1517,Omar,Farah,Kismayo,Consumer,27/03/22
+1518,Layla,Nur,Jowhar,Consumer,14/07/24
+1519,Khadra,Farah,Hargeisa,Consumer,22/02/22
+1520,Maryan,Abdi,Borama,Consumer,09/05/24
+1521,Abdi,Abdi,Mogadishu,Small Business,16/05/24
+1522,Nadia,Mohamed,Mogadishu,Consumer,09/03/23
+1523,Ayaan,Warsame,Garowe,Consumer,25/09/24
+1524,Ismail,Warsame,Jowhar,Corporate,10/04/22
+1525,Amal,Warsame,Garowe,Consumer,16/09/24
+1526,Yusuf,Mohamed,Bosaso,Consumer,22/08/23
+1527,Nadia,Jama,Mogadishu,Consumer,07/02/23
+1528,Ahmed,Ali,Kismayo,Consumer,31/01/23
+1529,Ahmed,Adan,Baidoa,Consumer,19/02/23
+1530,Layla,Adan,Baidoa,Consumer,27/07/24
+1531,Khadra,Farah,Borama,Consumer,08/11/23
+1532,Ibrahim,Hassan,Mogadishu,Consumer,08/04/23
+1533,Yusuf,Ahmed,Mogadishu,Consumer,25/06/23
+1534,Hassan,Farah,Bosaso,Consumer,27/02/25
+1535,Khadra,Abdi,Mogadishu,Consumer,25/03/22
+1536,Yusuf,Osman,Kismayo,Small Business,28/09/22
+1537,Fatima,Omar,Garowe,Consumer,01/09/22
+1538,Nadia,Ismail,Mogadishu,Consumer,23/01/23
+1539,Nadia,Yusuf,Mogadishu,Small Business,02/08/22
+1540,Mohamed,Mohamed,Bosaso,Consumer,28/03/24
+1541,Ismail,Ibrahim,Jowhar,Consumer,04/04/25
+1542,Maryan,Omar,Hargeisa,Consumer,28/02/22
+1543,Adam,Ahmed,Jowhar,Small Business,01/06/24
+1544,Yusuf,Warsame,Bosaso,Small Business,22/04/24
+1545,Ayaan,Abdi,Jowhar,Consumer,12/07/24
+1546,Fatima,Ismail,Bosaso,Small Business,03/05/22
+1547,Nadia,Nur,Kismayo,Consumer,08/03/25
+1548,Amal,Abdi,Borama,Consumer,15/03/23
+1549,Ayaan,Abdi,Mogadishu,Consumer,18/10/24
+1550,Layla,Warsame,Bosaso,Consumer,16/07/23
+1551,Layla,Ibrahim,Bosaso,Small Business,28/04/22
+1552,Ibrahim,Mohamed,Hargeisa,Consumer,23/06/24
+1553,Nadia,Omar,Bosaso,Consumer,30/01/23
+1554,Nadia,Warsame,Baidoa,Corporate,25/05/24
+1555,Samira,Ahmed,Borama,Consumer,23/07/24
+1556,Abdi,Mohamed,Mogadishu,Consumer,06/01/25
+1557,Sara,Ahmed,Mogadishu,Consumer,09/08/24
+1558,Omar,Mohamed,Hargeisa,Small Business,16/03/22
+1559,Ahmed,Ibrahim,Kismayo,Small Business,22/10/22
+1560,Fatima,Yusuf,Mogadishu,Consumer,21/01/22
+1561,Khadra,Ahmed,Baidoa,Small Business,09/04/25
+1562,Ismail,Warsame,Mogadishu,Consumer,04/11/24
+1563,Mohamed,Mohamed,Baidoa,Small Business,14/07/23
+1564,Samira,Adan,Borama,Consumer,14/01/25
+1565,Adam,Abdi,Borama,Consumer,18/03/25
+1566,Amal,Jama,Garowe,Corporate,07/01/23
+1567,Ali,Farah,Garowe,Consumer,28/03/24
+1568,Samira,Nur,Baidoa,Consumer,20/03/25
+1569,Ayaan,Abdi,Kismayo,Consumer,10/03/25
+1570,Fatima,Ali,Mogadishu,Corporate,28/12/24
+1571,Abdi,Yusuf,Bosaso,Consumer,25/04/24
+1572,Sara,Yusuf,Mogadishu,Consumer,05/06/23
+1573,Ibrahim,Abdi,Garowe,Consumer,06/01/23
+1574,Hassan,Nur,Jowhar,Consumer,11/04/22
+1575,Abdi,Adan,Bosaso,Consumer,23/10/23
+1576,Maryan,Omar,Baidoa,Small Business,25/08/24
+1577,Layla,Ibrahim,Bosaso,Corporate,31/08/22
+1578,Ibrahim,Ahmed,Jowhar,Consumer,23/01/24
+1579,Maryan,Warsame,Mogadishu,Consumer,27/05/23
+1580,Ahmed,Yusuf,Mogadishu,Consumer,28/04/24
+1581,Maryan,Abdi,Kismayo,Consumer,09/07/23
+1582,Mohamed,Abdi,Hargeisa,Small Business,23/01/25
+1583,Omar,Ibrahim,Bosaso,Consumer,14/08/22
+1584,Adam,Adan,Garowe,Consumer,02/08/22
+1585,Ahmed,Ibrahim,Jowhar,Small Business,19/12/23
+1586,Amal,Hassan,Jowhar,Consumer,08/03/22
+1587,Adam,Adan,Jowhar,Consumer,31/01/23
+1588,Ayaan,Hassan,Garowe,Consumer,04/09/23
+1589,Ismail,Omar,Hargeisa,Small Business,01/11/24
+1590,Nadia,Ismail,Mogadishu,Corporate,09/02/24
+1591,Abdi,Jama,Kismayo,Consumer,11/02/23
+1592,Nadia,Jama,Kismayo,Corporate,13/07/24
+1593,Ali,Omar,Garowe,Consumer,09/10/23
+1594,Fatima,Ali,Kismayo,Consumer,10/08/22
+1595,Layla,Ismail,Jowhar,Consumer,25/03/25
+1596,Mohamed,Adan,Borama,Consumer,16/10/23
+1597,Khadra,Omar,Hargeisa,Consumer,04/03/23
+1598,Omar,Mohamed,Mogadishu,Consumer,27/03/25
+1599,Samira,Ibrahim,Borama,Consumer,03/09/24
+1600,Hodan,Nur,Hargeisa,Consumer,02/10/24
+1601,Hassan,Jama,Baidoa,Consumer,06/01/23
+1602,Mohamed,Adan,Bosaso,Small Business,29/04/24
+1603,Nadia,Warsame,Garowe,Consumer,05/05/24
+1604,Omar,Mohamed,Jowhar,Consumer,17/08/22
+1605,Ayaan,Ahmed,Kismayo,Consumer,07/10/22
+1606,Ayaan,Ismail,Baidoa,Consumer,06/12/24
+1607,Mohamed,Abdi,Kismayo,Small Business,01/09/24
+1608,Samira,Omar,Borama,Consumer,28/01/24
+1609,Amal,Nur,Mogadishu,Consumer,13/11/24
+1610,Sara,Abdi,Mogadishu,Small Business,17/11/22
+1611,Amal,Adan,Mogadishu,Consumer,01/10/22
+1612,Nadia,Yusuf,Jowhar,Consumer,10/07/23
+1613,Ayaan,Ali,Kismayo,Consumer,23/04/24
+1614,Hodan,Yusuf,Baidoa,Corporate,30/10/23
+1615,Adam,Ali,Mogadishu,Consumer,26/09/24
+1616,Fatima,Hassan,Baidoa,Consumer,15/01/23
+1617,Ayaan,Ismail,Kismayo,Consumer,12/12/23
+1618,Abdi,Abdi,Jowhar,Consumer,16/01/24
+1619,Layla,Ali,Borama,Consumer,06/11/23
+1620,Amal,Osman,Jowhar,Consumer,26/04/22
+1621,Omar,Jama,Baidoa,Consumer,28/08/23
+1622,Omar,Osman,Jowhar,Corporate,01/12/24
+1623,Layla,Ismail,Jowhar,Small Business,14/01/23
+1624,Fatima,Osman,Borama,Consumer,11/04/23
+1625,Omar,Farah,Kismayo,Small Business,07/10/22
+1626,Omar,Jama,Kismayo,Consumer,10/09/23
+1627,Hassan,Mohamed,Garowe,Consumer,28/04/22
+1628,Hassan,Nur,Jowhar,Consumer,05/11/22
+1629,Khadra,Ali,Kismayo,Small Business,10/04/22
+1630,Amal,Ali,Kismayo,Small Business,18/09/22
+1631,Ali,Mohamed,Hargeisa,Consumer,19/09/24
+1632,Adam,Abdi,Mogadishu,Corporate,13/10/22
+1633,Ali,Abdi,Garowe,Consumer,24/11/22
+1634,Ayaan,Ismail,Bosaso,Small Business,31/01/25
+1635,Khadra,Osman,Garowe,Corporate,04/03/22
+1636,Nadia,Ismail,Garowe,Consumer,18/11/23
+1637,Nadia,Mohamed,Bosaso,Small Business,08/01/24
+1638,Ahmed,Ismail,Hargeisa,Consumer,27/10/24
+1639,Ayaan,Adan,Jowhar,Consumer,01/10/23
+1640,Amal,Jama,Borama,Consumer,24/07/24
+1641,Maryan,Osman,Kismayo,Consumer,20/01/25
+1642,Hodan,Yusuf,Mogadishu,Corporate,21/04/23
+1643,Maryan,Farah,Baidoa,Small Business,22/02/22
+1644,Yusuf,Warsame,Jowhar,Consumer,24/01/24
+1645,Hodan,Ahmed,Bosaso,Small Business,01/05/23
+1646,Fatima,Farah,Borama,Corporate,09/02/25
+1647,Mohamed,Abdi,Jowhar,Consumer,13/02/23
+1648,Ibrahim,Nur,Bosaso,Corporate,27/10/24
+1649,Ayaan,Warsame,Kismayo,Consumer,30/10/23
+1650,Ibrahim,Hassan,Hargeisa,Small Business,14/04/24
+1651,Omar,Omar,Jowhar,Consumer,25/05/24
+1652,Amal,Nur,Bosaso,Consumer,02/01/23
+1653,Abdi,Osman,Kismayo,Consumer,28/09/24
+1654,Samira,Ali,Kismayo,Consumer,07/09/22
+1655,Samira,Adan,Hargeisa,Consumer,15/01/23
+1656,Omar,Adan,Garowe,Consumer,21/05/24
+1657,Ali,Mohamed,Jowhar,Consumer,14/04/24
+1658,Hodan,Nur,Jowhar,Corporate,14/02/24
+1659,Sara,Mohamed,Garowe,Consumer,07/07/24
+1660,Khadra,Ali,Mogadishu,Consumer,31/03/23
+1661,Yusuf,Osman,Mogadishu,Consumer,01/01/23
+1662,Layla,Nur,Garowe,Consumer,07/02/23
+1663,Hodan,Omar,Borama,Small Business,27/02/22
+1664,Layla,Ahmed,Baidoa,Small Business,05/06/23
+1665,Mohamed,Omar,Kismayo,Consumer,12/02/25
+1666,Hodan,Warsame,Baidoa,Consumer,29/07/22
+1667,Mohamed,Omar,Kismayo,Small Business,30/11/24
+1668,Samira,Adan,Garowe,Consumer,26/03/24
+1669,Khadra,Warsame,Mogadishu,Small Business,22/06/22
+1670,Hodan,Omar,Borama,Consumer,22/08/22
+1671,Ismail,Ahmed,Mogadishu,Small Business,03/03/24
+1672,Layla,Nur,Baidoa,Consumer,03/03/24
+1673,Ayaan,Ahmed,Mogadishu,Consumer,28/11/24
+1674,Samira,Abdi,Garowe,Corporate,29/04/22
+1675,Hassan,Ali,Borama,Consumer,01/12/22
+1676,Khadra,Ahmed,Baidoa,Consumer,02/01/25
+1677,Amal,Warsame,Borama,Consumer,20/11/22
+1678,Omar,Ahmed,Jowhar,Consumer,07/10/24
+1679,Ahmed,Abdi,Kismayo,Consumer,16/03/25
+1680,Hassan,Mohamed,Mogadishu,Consumer,11/10/22
+1681,Amal,Warsame,Borama,Consumer,01/08/22
+1682,Hassan,Abdi,Hargeisa,Consumer,17/07/24
+1683,Amal,Adan,Jowhar,Small Business,22/01/24
+1684,Ismail,Yusuf,Mogadishu,Consumer,05/12/22
+1685,Omar,Yusuf,Kismayo,Consumer,11/11/24
+1686,Hodan,Hassan,Borama,Small Business,15/04/22
+1687,Layla,Omar,Baidoa,Consumer,09/02/24
+1688,Hodan,Ali,Kismayo,Consumer,17/12/23
+1689,Nadia,Ibrahim,Hargeisa,Consumer,02/02/24
+1690,Sara,Farah,Borama,Consumer,14/01/23
+1691,Sara,Abdi,Bosaso,Consumer,14/12/23
+1692,Abdi,Mohamed,Bosaso,Consumer,13/08/22
+1693,Sara,Farah,Garowe,Consumer,08/01/24
+1694,Khadra,Mohamed,Mogadishu,Consumer,24/08/22
+1695,Samira,Adan,Baidoa,Consumer,02/07/22
+1696,Abdi,Jama,Garowe,Consumer,13/12/23
+1697,Sara,Jama,Borama,Consumer,20/03/23
+1698,Abdi,Jama,Bosaso,Small Business,15/09/23
+1699,Maryan,Farah,Bosaso,Consumer,26/10/24
+1700,Ahmed,Ismail,Bosaso,Consumer,24/02/25
+1701,Maryan,Abdi,Borama,Consumer,01/02/25
+1702,Ahmed,Ibrahim,Bosaso,Consumer,19/01/24
+1703,Fatima,Farah,Kismayo,Consumer,04/06/22
+1704,Fatima,Abdi,Jowhar,Consumer,14/09/22
+1705,Mohamed,Ahmed,Borama,Small Business,23/08/22
+1706,Khadra,Adan,Baidoa,Consumer,15/05/23
+1707,Khadra,Ibrahim,Jowhar,Corporate,16/10/22
+1708,Omar,Jama,Garowe,Consumer,25/05/23
+1709,Mohamed,Warsame,Baidoa,Consumer,10/12/23
+1710,Hassan,Adan,Jowhar,Consumer,24/02/24
+1711,Layla,Mohamed,Hargeisa,Consumer,12/06/24
+1712,Ayaan,Jama,Bosaso,Consumer,15/02/24
+1713,Omar,Yusuf,Hargeisa,Consumer,25/10/22
+1714,Adam,Omar,Mogadishu,Consumer,17/05/22
+1715,Ibrahim,Yusuf,Mogadishu,Corporate,11/01/23
+1716,Ali,Jama,Jowhar,Small Business,28/03/22
+1717,Hodan,Adan,Hargeisa,Consumer,13/03/23
+1718,Amal,Ibrahim,Borama,Consumer,03/02/24
+1719,Ali,Warsame,Baidoa,Consumer,03/12/23
+1720,Nadia,Mohamed,Hargeisa,Consumer,30/07/24
+1721,Adam,Ismail,Mogadishu,Consumer,01/06/22
+1722,Samira,Warsame,Hargeisa,Consumer,28/10/24
+1723,Samira,Farah,Borama,Consumer,17/03/24
+1724,Sara,Nur,Hargeisa,Consumer,23/08/22
+1725,Abdi,Mohamed,Baidoa,Corporate,06/11/23
+1726,Amal,Jama,Garowe,Small Business,15/07/23
+1727,Ahmed,Farah,Borama,Corporate,07/02/22
+1728,Ayaan,Nur,Mogadishu,Consumer,05/03/25
+1729,Maryan,Abdi,Baidoa,Consumer,01/04/24
+1730,Amal,Ibrahim,Hargeisa,Consumer,25/02/23
+1731,Fatima,Osman,Hargeisa,Consumer,14/12/22
+1732,Ismail,Abdi,Garowe,Consumer,07/01/25
+1733,Samira,Hassan,Mogadishu,Small Business,18/01/24
+1734,Samira,Warsame,Mogadishu,Consumer,30/09/22
+1735,Ali,Osman,Kismayo,Consumer,30/03/25
+1736,Ali,Farah,Mogadishu,Consumer,04/11/22
+1737,Hodan,Ahmed,Garowe,Consumer,02/09/24
+1738,Nadia,Abdi,Bosaso,Consumer,03/01/24
+1739,Ali,Hassan,Kismayo,Consumer,29/10/24
+1740,Khadra,Ali,Kismayo,Consumer,20/03/23
+1741,Yusuf,Osman,Hargeisa,Consumer,10/02/25
+1742,Fatima,Yusuf,Hargeisa,Corporate,09/02/23
+1743,Samira,Mohamed,Mogadishu,Consumer,02/05/24
+1744,Ali,Ismail,Kismayo,Small Business,17/02/24
+1745,Sara,Ismail,Jowhar,Consumer,25/04/22
+1746,Samira,Hassan,Hargeisa,Consumer,18/02/25
+1747,Nadia,Ibrahim,Garowe,Consumer,06/03/22
+1748,Mohamed,Osman,Jowhar,Consumer,04/04/24
+1749,Layla,Abdi,Hargeisa,Consumer,27/08/22
+1750,Fatima,Ibrahim,Borama,Small Business,29/10/22
+1751,Khadra,Ismail,Borama,Small Business,26/08/24
+1752,Samira,Yusuf,Hargeisa,Consumer,04/01/23
+1753,Omar,Ahmed,Kismayo,Consumer,21/08/22
+1754,Hassan,Warsame,Bosaso,Corporate,14/07/22
+1755,Yusuf,Warsame,Bosaso,Consumer,25/06/24
+1756,Amal,Jama,Kismayo,Consumer,01/11/24
+1757,Yusuf,Ibrahim,Baidoa,Consumer,09/07/24
+1758,Ibrahim,Adan,Bosaso,Small Business,20/11/23
+1759,Amal,Farah,Borama,Corporate,26/06/22
+1760,Nadia,Ahmed,Garowe,Consumer,05/08/22
+1761,Ismail,Warsame,Kismayo,Small Business,31/10/24
+1762,Ahmed,Ahmed,Mogadishu,Small Business,22/09/23
+1763,Hassan,Hassan,Borama,Consumer,13/06/22
+1764,Fatima,Ahmed,Garowe,Consumer,22/02/22
+1765,Adam,Omar,Garowe,Consumer,06/08/22
+1766,Nadia,Yusuf,Kismayo,Corporate,25/09/24
+1767,Mohamed,Warsame,Garowe,Consumer,03/04/24
+1768,Samira,Ahmed,Kismayo,Small Business,20/01/23
+1769,Ahmed,Ibrahim,Bosaso,Consumer,25/02/22
+1770,Samira,Ali,Hargeisa,Small Business,28/04/22
+1771,Hodan,Omar,Borama,Consumer,18/06/24
+1772,Samira,Omar,Baidoa,Consumer,08/03/24
+1773,Maryan,Farah,Hargeisa,Small Business,19/02/24
+1774,Maryan,Ahmed,Borama,Small Business,12/10/24
+1775,Amal,Jama,Kismayo,Small Business,13/03/24
+1776,Ibrahim,Farah,Borama,Consumer,24/04/24
+1777,Khadra,Nur,Bosaso,Small Business,04/05/24
+1778,Hassan,Farah,Kismayo,Consumer,09/12/23
+1779,Adam,Ali,Hargeisa,Consumer,08/01/25
+1780,Omar,Hassan,Mogadishu,Consumer,22/01/22
+1781,Layla,Ahmed,Mogadishu,Consumer,22/04/24
+1782,Ismail,Abdi,Jowhar,Consumer,21/01/25
+1783,Hodan,Ismail,Jowhar,Corporate,11/07/22
+1784,Nadia,Warsame,Borama,Consumer,15/10/24
+1785,Layla,Farah,Mogadishu,Small Business,31/01/25
+1786,Omar,Yusuf,Kismayo,Consumer,31/01/23
+1787,Ayaan,Mohamed,Garowe,Consumer,27/10/24
+1788,Layla,Yusuf,Kismayo,Consumer,02/10/23
+1789,Layla,Ali,Garowe,Corporate,15/10/24
+1790,Abdi,Ali,Hargeisa,Small Business,21/07/23
+1791,Ahmed,Ibrahim,Baidoa,Corporate,19/08/22
+1792,Sara,Nur,Garowe,Corporate,23/05/24
+1793,Adam,Nur,Mogadishu,Consumer,28/07/23
+1794,Fatima,Hassan,Kismayo,Consumer,28/08/22
+1795,Khadra,Jama,Hargeisa,Small Business,31/03/22
+1796,Maryan,Warsame,Mogadishu,Consumer,20/08/22
+1797,Omar,Osman,Hargeisa,Consumer,02/04/23
+1798,Ahmed,Farah,Baidoa,Consumer,21/08/22
+1799,Layla,Yusuf,Bosaso,Consumer,20/12/22
+1800,Hodan,Mohamed,Kismayo,Consumer,01/10/24
+1801,Ismail,Ali,Borama,Consumer,15/03/23
+1802,Sara,Ali,Kismayo,Consumer,11/12/22
+1803,Ahmed,Hassan,Jowhar,Consumer,26/10/23
+1804,Samira,Mohamed,Baidoa,Consumer,19/10/23
+1805,Layla,Adan,Kismayo,Consumer,10/05/22
+1806,Amal,Mohamed,Jowhar,Small Business,21/05/22
+1807,Layla,Hassan,Borama,Consumer,19/02/23
+1808,Khadra,Ali,Garowe,Consumer,21/01/25
+1809,Hodan,Warsame,Hargeisa,Small Business,18/09/23
+1810,Samira,Ahmed,Borama,Consumer,11/10/22
+1811,Sara,Ahmed,Mogadishu,Consumer,11/08/22
+1812,Maryan,Hassan,Baidoa,Small Business,14/01/24
+1813,Khadra,Mohamed,Garowe,Consumer,08/04/23
+1814,Nadia,Farah,Mogadishu,Small Business,09/03/25
+1815,Ibrahim,Hassan,Mogadishu,Small Business,23/12/22
+1816,Omar,Warsame,Baidoa,Consumer,12/11/24
+1817,Layla,Hassan,Garowe,Consumer,08/05/24
+1818,Ahmed,Omar,Bosaso,Consumer,27/10/23
+1819,Khadra,Nur,Mogadishu,Consumer,11/10/24
+1820,Ismail,Yusuf,Mogadishu,Consumer,26/03/22
+1821,Ayaan,Mohamed,Garowe,Consumer,13/09/23
+1822,Ismail,Jama,Kismayo,Consumer,20/11/24
+1823,Amal,Ibrahim,Mogadishu,Consumer,28/08/22
+1824,Ibrahim,Ismail,Hargeisa,Consumer,29/12/22
+1825,Samira,Ibrahim,Garowe,Consumer,01/04/24
+1826,Ayaan,Mohamed,Mogadishu,Consumer,30/10/23
+1827,Ali,Jama,Baidoa,Small Business,09/04/22
+1828,Layla,Osman,Borama,Consumer,16/02/22
+1829,Omar,Warsame,Hargeisa,Consumer,18/04/24
+1830,Sara,Omar,Jowhar,Corporate,26/02/23
+1831,Ahmed,Omar,Jowhar,Consumer,03/03/22
+1832,Nadia,Ismail,Borama,Consumer,06/02/25
+1833,Sara,Ali,Jowhar,Consumer,16/02/25
+1834,Fatima,Yusuf,Borama,Consumer,06/10/24
+1835,Ayaan,Ahmed,Mogadishu,Consumer,21/08/23
+1836,Layla,Abdi,Hargeisa,Consumer,27/01/23
+1837,Mohamed,Warsame,Hargeisa,Consumer,03/09/24
+1838,Hassan,Ismail,Kismayo,Small Business,11/12/24
+1839,Omar,Abdi,Borama,Consumer,26/08/23
+1840,Hassan,Adan,Hargeisa,Consumer,03/12/22
+1841,Ibrahim,Abdi,Kismayo,Small Business,20/03/24
+1842,Hodan,Mohamed,Garowe,Consumer,22/01/24
+1843,Nadia,Ismail,Kismayo,Small Business,05/03/25
+1844,Maryan,Ibrahim,Baidoa,Consumer,30/05/24
+1845,Hodan,Ibrahim,Bosaso,Small Business,27/09/23
+1846,Ismail,Ahmed,Mogadishu,Consumer,11/09/22
+1847,Ayaan,Ismail,Garowe,Small Business,11/02/25
+1848,Omar,Mohamed,Bosaso,Corporate,20/01/22
+1849,Adam,Abdi,Bosaso,Consumer,12/06/23
+1850,Amal,Jama,Garowe,Consumer,14/03/25
+1851,Adam,Adan,Baidoa,Consumer,11/01/23
+1852,Sara,Osman,Kismayo,Consumer,15/06/22
+1853,Samira,Nur,Mogadishu,Consumer,10/05/24
+1854,Layla,Farah,Kismayo,Consumer,09/09/23
+1855,Fatima,Ibrahim,Hargeisa,Consumer,04/09/23
+1856,Amal,Warsame,Kismayo,Consumer,18/05/23
+1857,Omar,Jama,Jowhar,Consumer,01/07/24
+1858,Ibrahim,Warsame,Garowe,Consumer,20/03/22
+1859,Mohamed,Ali,Mogadishu,Consumer,08/08/23
+1860,Ali,Ismail,Kismayo,Consumer,19/11/23
+1861,Sara,Hassan,Mogadishu,Consumer,31/01/23
+1862,Adam,Farah,Mogadishu,Consumer,31/01/25
+1863,Hodan,Ibrahim,Hargeisa,Consumer,06/02/23
+1864,Ibrahim,Adan,Hargeisa,Consumer,01/09/24
+1865,Fatima,Omar,Garowe,Consumer,12/08/22
+1866,Fatima,Ibrahim,Baidoa,Small Business,02/06/23
+1867,Ayaan,Jama,Jowhar,Consumer,26/09/23
+1868,Maryan,Ali,Bosaso,Consumer,24/08/22
+1869,Maryan,Warsame,Mogadishu,Small Business,26/04/22
+1870,Sara,Abdi,Baidoa,Small Business,01/04/25
+1871,Adam,Omar,Bosaso,Corporate,14/08/22
+1872,Omar,Mohamed,Bosaso,Consumer,18/08/22
+1873,Ali,Yusuf,Jowhar,Consumer,01/07/22
+1874,Fatima,Abdi,Garowe,Small Business,29/07/22
+1875,Omar,Yusuf,Bosaso,Consumer,06/04/22
+1876,Omar,Farah,Jowhar,Consumer,12/06/24
+1877,Khadra,Osman,Bosaso,Small Business,26/01/24
+1878,Ali,Hassan,Mogadishu,Small Business,14/01/25
+1879,Ahmed,Osman,Mogadishu,Corporate,19/02/23
+1880,Nadia,Omar,Borama,Corporate,29/01/23
+1881,Hassan,Ahmed,Baidoa,Small Business,27/11/23
+1882,Mohamed,Omar,Kismayo,Consumer,23/04/24
+1883,Maryan,Osman,Jowhar,Small Business,27/08/23
+1884,Maryan,Ibrahim,Hargeisa,Consumer,05/08/23
+1885,Yusuf,Jama,Jowhar,Consumer,13/05/22
+1886,Maryan,Warsame,Kismayo,Small Business,01/03/24
+1887,Ali,Ibrahim,Baidoa,Consumer,11/10/23
+1888,Khadra,Ibrahim,Hargeisa,Consumer,09/08/22
+1889,Layla,Jama,Kismayo,Consumer,02/09/24
+1890,Ayaan,Jama,Borama,Small Business,05/12/24
+1891,Samira,Farah,Hargeisa,Consumer,27/02/24
+1892,Ayaan,Abdi,Mogadishu,Small Business,22/11/23
+1893,Amal,Ahmed,Kismayo,Consumer,08/02/22
+1894,Ayaan,Ahmed,Jowhar,Small Business,21/11/23
+1895,Samira,Ibrahim,Hargeisa,Small Business,11/06/22
+1896,Hodan,Yusuf,Borama,Consumer,01/02/25
+1897,Ali,Farah,Jowhar,Consumer,10/06/22
+1898,Maryan,Ismail,Bosaso,Consumer,13/12/24
+1899,Maryan,Ismail,Hargeisa,Corporate,23/11/24
+1900,Khadra,Adan,Hargeisa,Consumer,30/08/22
+1901,Yusuf,Ibrahim,Borama,Corporate,24/08/24
+1902,Khadra,Hassan,Bosaso,Consumer,08/06/24
+1903,Layla,Warsame,Kismayo,Small Business,23/04/22
+1904,Layla,Jama,Garowe,Small Business,10/10/24
+1905,Fatima,Abdi,Kismayo,Small Business,14/11/22
+1906,Yusuf,Mohamed,Bosaso,Corporate,23/01/22
+1907,Khadra,Jama,Baidoa,Consumer,03/04/24
+1908,Maryan,Hassan,Jowhar,Consumer,15/02/25
+1909,Hassan,Yusuf,Borama,Small Business,02/12/23
+1910,Ismail,Omar,Kismayo,Small Business,15/10/24
+1911,Samira,Nur,Hargeisa,Consumer,10/02/25
+1912,Samira,Omar,Borama,Consumer,03/12/24
+1913,Ayaan,Osman,Mogadishu,Consumer,08/05/22
+1914,Ismail,Hassan,Bosaso,Consumer,25/05/24
+1915,Yusuf,Osman,Jowhar,Consumer,07/06/22
+1916,Ahmed,Ibrahim,Kismayo,Consumer,06/04/24
+1917,Layla,Mohamed,Borama,Small Business,01/05/24
+1918,Ayaan,Ali,Jowhar,Consumer,27/05/23
+1919,Omar,Jama,Kismayo,Consumer,14/02/22
+1920,Ayaan,Ali,Borama,Consumer,05/02/25
+1921,Ahmed,Yusuf,Hargeisa,Consumer,07/08/22
+1922,Hodan,Ibrahim,Mogadishu,Small Business,19/03/23
+1923,Hassan,Ahmed,Mogadishu,Corporate,11/11/22
+1924,Omar,Jama,Baidoa,Consumer,26/06/22
+1925,Hassan,Osman,Borama,Small Business,16/08/22
+1926,Ayaan,Ahmed,Kismayo,Small Business,24/09/22
+1927,Layla,Abdi,Mogadishu,Small Business,19/05/24
+1928,Nadia,Adan,Bosaso,Consumer,17/04/24
+1929,Samira,Mohamed,Mogadishu,Corporate,04/05/23
+1930,Ahmed,Adan,Garowe,Consumer,03/12/23
+1931,Nadia,Mohamed,Garowe,Consumer,18/11/23
+1932,Ismail,Omar,Mogadishu,Consumer,22/09/24
+1933,Samira,Farah,Borama,Consumer,23/12/22
+1934,Maryan,Jama,Baidoa,Consumer,21/05/24
+1935,Omar,Osman,Mogadishu,Consumer,23/07/22
+1936,Samira,Adan,Hargeisa,Consumer,06/07/23
+1937,Ahmed,Yusuf,Jowhar,Small Business,19/11/22
+1938,Ibrahim,Ali,Kismayo,Small Business,17/08/23
+1939,Nadia,Ismail,Baidoa,Consumer,30/06/22
+1940,Hodan,Nur,Hargeisa,Small Business,14/05/23
+1941,Khadra,Yusuf,Baidoa,Small Business,24/03/22
+1942,Khadra,Ahmed,Hargeisa,Small Business,30/10/22
+1943,Ahmed,Ahmed,Kismayo,Consumer,19/09/22
+1944,Ahmed,Adan,Kismayo,Small Business,23/02/24
+1945,Sara,Nur,Garowe,Corporate,02/07/24
+1946,Omar,Hassan,Borama,Small Business,23/11/23
+1947,Ismail,Abdi,Hargeisa,Consumer,01/08/24
+1948,Sara,Jama,Jowhar,Consumer,14/11/23
+1949,Hassan,Mohamed,Garowe,Consumer,20/11/23
+1950,Maryan,Warsame,Hargeisa,Consumer,31/01/23
+1951,Layla,Ismail,Garowe,Consumer,07/03/25
+1952,Layla,Osman,Kismayo,Consumer,18/04/24
+1953,Maryan,Yusuf,Baidoa,Small Business,27/05/24
+1954,Samira,Osman,Bosaso,Small Business,02/04/24
+1955,Ali,Ahmed,Garowe,Consumer,26/02/25
+1956,Sara,Farah,Hargeisa,Corporate,18/02/22
+1957,Ibrahim,Omar,Hargeisa,Consumer,28/02/24
+1958,Nadia,Ali,Bosaso,Small Business,20/10/22
+1959,Maryan,Abdi,Borama,Small Business,20/06/23
+1960,Mohamed,Farah,Jowhar,Small Business,07/11/22
+1961,Ayaan,Abdi,Kismayo,Corporate,21/06/23
+1962,Samira,Hassan,Hargeisa,Consumer,01/10/23
+1963,Maryan,Warsame,Mogadishu,Small Business,22/08/22
+1964,Sara,Adan,Baidoa,Consumer,28/08/23
+1965,Ibrahim,Adan,Garowe,Small Business,04/04/22
+1966,Ibrahim,Ahmed,Borama,Small Business,23/11/22
+1967,Ahmed,Omar,Jowhar,Small Business,13/08/22
+1968,Abdi,Nur,Bosaso,Consumer,24/08/24
+1969,Ahmed,Jama,Baidoa,Small Business,08/06/24
+1970,Omar,Nur,Kismayo,Consumer,11/01/22
+1971,Omar,Farah,Borama,Consumer,01/11/24
+1972,Maryan,Abdi,Jowhar,Small Business,04/02/22
+1973,Hassan,Mohamed,Garowe,Consumer,23/03/23
+1974,Amal,Hassan,Garowe,Small Business,17/03/23
+1975,Adam,Mohamed,Bosaso,Consumer,15/10/23
+1976,Khadra,Omar,Mogadishu,Consumer,18/08/23
+1977,Ali,Jama,Bosaso,Small Business,17/08/22
+1978,Maryan,Jama,Kismayo,Consumer,10/12/22
+1979,Adam,Farah,Borama,Consumer,08/01/25
+1980,Sara,Osman,Borama,Small Business,15/09/24
+1981,Ayaan,Hassan,Hargeisa,Consumer,25/02/25
+1982,Ali,Ismail,Mogadishu,Consumer,27/06/24
+1983,Omar,Jama,Mogadishu,Consumer,11/06/23
+1984,Ali,Jama,Borama,Small Business,16/03/22
+1985,Ahmed,Farah,Borama,Small Business,15/07/22
+1986,Ayaan,Ahmed,Baidoa,Small Business,29/01/22
+1987,Khadra,Ibrahim,Jowhar,Consumer,07/12/23
+1988,Maryan,Hassan,Baidoa,Small Business,17/10/24
+1989,Samira,Mohamed,Baidoa,Small Business,16/01/22
+1990,Samira,Omar,Mogadishu,Small Business,15/03/24
+1991,Adam,Jama,Hargeisa,Consumer,28/07/24
+1992,Adam,Jama,Garowe,Small Business,24/08/24
+1993,Hassan,Adan,Baidoa,Small Business,05/01/25
+1994,Ismail,Warsame,Hargeisa,Consumer,17/08/22
+1995,Adam,Ahmed,Bosaso,Consumer,19/08/24
+1996,Fatima,Jama,Kismayo,Small Business,16/12/23
+1997,Ismail,Ibrahim,Baidoa,Consumer,10/09/24
+1998,Sara,Warsame,Bosaso,Corporate,27/07/23
+1999,Layla,Adan,Garowe,Small Business,07/09/23
+2000,Hodan,Ali,Kismayo,Consumer,22/11/22
+2001,Yusuf,Ahmed,Kismayo,Consumer,24/05/24
+2002,Mohamed,Omar,Garowe,Consumer,25/12/22
+2003,Hodan,Abdi,Baidoa,Corporate,20/11/22
+2004,Amal,Hassan,Mogadishu,Consumer,14/06/22
+2005,Sara,Farah,Garowe,Small Business,08/03/24
+2006,Ibrahim,Omar,Garowe,Consumer,31/03/23
+2007,Khadra,Ismail,Garowe,Consumer,22/03/25
+2008,Yusuf,Hassan,Kismayo,Consumer,24/02/25
+2009,Ismail,Warsame,Jowhar,Consumer,12/07/22
+2010,Layla,Osman,Hargeisa,Corporate,19/09/23
+2011,Ayaan,Farah,Bosaso,Consumer,14/06/23
+2012,Amal,Yusuf,Mogadishu,Consumer,30/10/24
+2013,Sara,Mohamed,Baidoa,Consumer,02/04/22
+2014,Mohamed,Ali,Baidoa,Consumer,19/05/22
+2015,Amal,Ahmed,Bosaso,Consumer,26/04/23
+2016,Yusuf,Jama,Hargeisa,Small Business,25/03/23
+2017,Amal,Osman,Garowe,Consumer,18/05/24
+2018,Ismail,Adan,Jowhar,Consumer,06/12/22
+2019,Adam,Ismail,Mogadishu,Consumer,11/12/24
+2020,Amal,Osman,Baidoa,Corporate,11/04/23
+2021,Ismail,Omar,Bosaso,Consumer,19/12/23
+2022,Maryan,Ali,Borama,Consumer,09/03/24
+2023,Amal,Abdi,Jowhar,Small Business,20/04/23
+2024,Yusuf,Nur,Bosaso,Consumer,05/02/23
+2025,Ayaan,Hassan,Jowhar,Consumer,28/08/23
+2026,Nadia,Hassan,Baidoa,Consumer,20/07/24
+2027,Khadra,Omar,Garowe,Small Business,23/09/24
+2028,Khadra,Ibrahim,Borama,Consumer,10/07/24
+2029,Amal,Ibrahim,Hargeisa,Small Business,31/03/24
+2030,Nadia,Jama,Mogadishu,Consumer,19/10/23
+2031,Abdi,Ismail,Hargeisa,Consumer,21/08/23
+2032,Maryan,Yusuf,Hargeisa,Consumer,22/03/25
+2033,Khadra,Mohamed,Bosaso,Consumer,29/05/23
+2034,Mohamed,Farah,Jowhar,Small Business,26/10/24
+2035,Ayaan,Abdi,Mogadishu,Consumer,15/05/23
+2036,Ali,Jama,Mogadishu,Consumer,18/12/23
+2037,Khadra,Ali,Baidoa,Consumer,15/02/25
+2038,Samira,Ibrahim,Baidoa,Corporate,24/08/23
+2039,Mohamed,Yusuf,Mogadishu,Consumer,28/10/23
+2040,Hodan,Yusuf,Borama,Corporate,13/04/23
+2041,Amal,Ismail,Kismayo,Consumer,10/06/22
+2042,Mohamed,Omar,Baidoa,Consumer,27/09/22
+2043,Layla,Abdi,Kismayo,Consumer,15/12/24
+2044,Khadra,Warsame,Bosaso,Consumer,16/08/22
+2045,Ahmed,Farah,Borama,Consumer,28/04/24
+2046,Ayaan,Ismail,Mogadishu,Consumer,29/05/22
+2047,Maryan,Mohamed,Borama,Corporate,05/12/24
+2048,Yusuf,Ismail,Baidoa,Small Business,13/03/25
+2049,Fatima,Ismail,Hargeisa,Small Business,24/09/23
+2050,Hassan,Ahmed,Bosaso,Consumer,17/02/23
+2051,Hassan,Omar,Mogadishu,Consumer,04/06/23
+2052,Khadra,Farah,Garowe,Consumer,22/01/23
+2053,Ali,Ahmed,Bosaso,Small Business,02/10/22
+2054,Hodan,Ahmed,Jowhar,Corporate,19/12/22
+2055,Ayaan,Adan,Kismayo,Consumer,25/12/24
+2056,Mohamed,Abdi,Borama,Consumer,07/01/25
+2057,Yusuf,Adan,Mogadishu,Consumer,21/08/23
+2058,Maryan,Abdi,Bosaso,Consumer,12/07/23
+2059,Ayaan,Jama,Borama,Consumer,23/04/22
+2060,Fatima,Ali,Mogadishu,Consumer,19/01/25
+2061,Maryan,Yusuf,Baidoa,Small Business,21/05/22
+2062,Samira,Farah,Bosaso,Consumer,31/12/23
+2063,Omar,Omar,Baidoa,Consumer,12/08/23
+2064,Fatima,Jama,Bosaso,Corporate,15/02/23
+2065,Khadra,Nur,Baidoa,Consumer,12/01/23
+2066,Ayaan,Ismail,Jowhar,Consumer,21/03/25
+2067,Samira,Hassan,Borama,Consumer,21/01/24
+2068,Maryan,Omar,Garowe,Consumer,19/09/23
+2069,Hodan,Ali,Bosaso,Consumer,21/09/24
+2070,Fatima,Mohamed,Jowhar,Small Business,04/12/23
+2071,Ali,Osman,Bosaso,Consumer,07/04/23
+2072,Ali,Osman,Baidoa,Consumer,12/01/22
+2073,Sara,Yusuf,Mogadishu,Small Business,25/03/25
+2074,Abdi,Osman,Bosaso,Consumer,22/04/23
+2075,Ahmed,Osman,Jowhar,Small Business,27/07/24
+2076,Ismail,Hassan,Baidoa,Small Business,05/02/23
+2077,Omar,Ibrahim,Hargeisa,Consumer,18/03/24
+2078,Ali,Adan,Baidoa,Small Business,26/06/22
+2079,Abdi,Mohamed,Borama,Consumer,26/02/22
+2080,Mohamed,Adan,Garowe,Corporate,24/03/23
+2081,Yusuf,Abdi,Hargeisa,Consumer,22/07/22
+2082,Hassan,Ahmed,Borama,Corporate,08/01/24
+2083,Yusuf,Ibrahim,Borama,Small Business,21/07/22
+2084,Ayaan,Adan,Borama,Consumer,29/12/22
+2085,Khadra,Omar,Mogadishu,Consumer,10/06/24
+2086,Abdi,Omar,Borama,Corporate,30/03/23
+2087,Khadra,Adan,Mogadishu,Small Business,22/12/22
+2088,Ahmed,Ismail,Borama,Consumer,04/08/22
+2089,Mohamed,Adan,Kismayo,Small Business,29/08/24
+2090,Hodan,Osman,Jowhar,Consumer,09/07/23
+2091,Ayaan,Abdi,Hargeisa,Consumer,05/06/24
+2092,Samira,Ali,Kismayo,Consumer,23/01/22
+2093,Omar,Farah,Borama,Consumer,04/06/22
+2094,Ismail,Ibrahim,Hargeisa,Small Business,06/09/22
+2095,Sara,Ibrahim,Hargeisa,Consumer,19/01/24
+2096,Hassan,Adan,Bosaso,Small Business,15/03/24
+2097,Hodan,Warsame,Garowe,Consumer,14/05/22
+2098,Fatima,Mohamed,Kismayo,Consumer,17/11/22
+2099,Ibrahim,Yusuf,Garowe,Consumer,25/01/23
+2100,Ismail,Mohamed,Hargeisa,Consumer,10/03/23
+2101,Omar,Farah,Mogadishu,Consumer,11/11/24
+2102,Omar,Omar,Hargeisa,Consumer,22/05/24
+2103,Layla,Adan,Garowe,Consumer,22/02/25
+2104,Adam,Omar,Kismayo,Consumer,07/01/25
+2105,Hodan,Omar,Borama,Consumer,07/05/24
+2106,Ibrahim,Warsame,Bosaso,Consumer,20/02/22
+2107,Fatima,Omar,Bosaso,Small Business,25/06/22
+2108,Ismail,Farah,Bosaso,Corporate,19/05/24
+2109,Ibrahim,Jama,Borama,Consumer,10/09/22
+2110,Amal,Abdi,Bosaso,Consumer,23/08/24
+2111,Hassan,Nur,Kismayo,Consumer,09/01/24
+2112,Ali,Yusuf,Borama,Corporate,03/02/25
+2113,Amal,Adan,Bosaso,Consumer,29/10/22
+2114,Mohamed,Ismail,Borama,Consumer,02/07/23
+2115,Khadra,Farah,Garowe,Consumer,17/12/23
+2116,Amal,Osman,Jowhar,Consumer,18/02/24
+2117,Ali,Jama,Jowhar,Consumer,25/09/22
+2118,Adam,Yusuf,Kismayo,Small Business,08/04/25
+2119,Maryan,Farah,Baidoa,Consumer,06/10/24
+2120,Hodan,Jama,Mogadishu,Consumer,05/07/23
+2121,Nadia,Omar,Bosaso,Consumer,10/03/25
+2122,Yusuf,Ismail,Mogadishu,Consumer,15/03/25
+2123,Adam,Abdi,Borama,Corporate,10/11/22
+2124,Sara,Adan,Mogadishu,Consumer,03/07/22
+2125,Ali,Ibrahim,Kismayo,Small Business,14/12/23
+2126,Ahmed,Mohamed,Kismayo,Consumer,08/05/22
+2127,Nadia,Ahmed,Hargeisa,Consumer,01/12/23
+2128,Hodan,Nur,Jowhar,Corporate,21/01/23
+2129,Omar,Abdi,Bosaso,Consumer,28/09/22
+2130,Sara,Ibrahim,Hargeisa,Small Business,21/03/24
+2131,Layla,Ali,Mogadishu,Consumer,19/02/23
+2132,Mohamed,Adan,Baidoa,Small Business,17/07/22
+2133,Hassan,Farah,Hargeisa,Consumer,15/12/24
+2134,Ahmed,Ali,Hargeisa,Consumer,10/04/24
+2135,Adam,Ibrahim,Kismayo,Small Business,20/09/23
+2136,Layla,Abdi,Baidoa,Corporate,27/08/23
+2137,Hodan,Farah,Borama,Corporate,07/03/25
+2138,Amal,Adan,Mogadishu,Small Business,16/12/24
+2139,Omar,Osman,Hargeisa,Small Business,06/10/24
+2140,Layla,Ahmed,Baidoa,Consumer,12/03/22
+2141,Ibrahim,Omar,Jowhar,Consumer,29/06/24
+2142,Hassan,Farah,Bosaso,Consumer,17/08/23
+2143,Layla,Osman,Baidoa,Consumer,23/08/23
+2144,Maryan,Adan,Jowhar,Consumer,29/05/23
+2145,Hodan,Adan,Mogadishu,Consumer,25/03/22
+2146,Ibrahim,Farah,Baidoa,Consumer,20/09/24
+2147,Nadia,Abdi,Jowhar,Small Business,02/12/24
+2148,Yusuf,Osman,Baidoa,Consumer,18/04/24
+2149,Hassan,Abdi,Baidoa,Consumer,29/08/23
+2150,Nadia,Jama,Bosaso,Consumer,20/03/24
+2151,Amal,Ibrahim,Jowhar,Small Business,13/05/22
+2152,Ali,Hassan,Jowhar,Small Business,24/12/24
+2153,Hodan,Farah,Hargeisa,Consumer,17/10/22
+2154,Sara,Nur,Mogadishu,Consumer,11/01/23
+2155,Ayaan,Adan,Bosaso,Consumer,08/02/24
+2156,Khadra,Mohamed,Baidoa,Consumer,12/04/23
+2157,Ahmed,Farah,Baidoa,Consumer,17/03/25
+2158,Khadra,Ibrahim,Hargeisa,Consumer,16/04/23
+2159,Sara,Ismail,Mogadishu,Consumer,29/05/22
+2160,Maryan,Ismail,Kismayo,Consumer,29/03/22
+2161,Sara,Yusuf,Bosaso,Corporate,31/01/23
+2162,Ahmed,Nur,Hargeisa,Corporate,29/02/24
+2163,Amal,Adan,Mogadishu,Consumer,10/01/25
+2164,Yusuf,Ali,Bosaso,Consumer,14/05/24
+2165,Maryan,Adan,Baidoa,Consumer,24/01/22
+2166,Fatima,Jama,Mogadishu,Consumer,13/08/24
+2167,Hodan,Omar,Mogadishu,Corporate,07/11/22
+2168,Samira,Osman,Borama,Consumer,26/10/23
+2169,Omar,Adan,Mogadishu,Small Business,14/03/23
+2170,Ayaan,Hassan,Kismayo,Consumer,07/12/23
+2171,Ahmed,Ahmed,Mogadishu,Corporate,26/02/23
+2172,Samira,Ismail,Kismayo,Consumer,17/11/22
+2173,Ismail,Ahmed,Baidoa,Small Business,10/08/23
+2174,Khadra,Ahmed,Kismayo,Consumer,04/08/24
+2175,Fatima,Abdi,Bosaso,Consumer,01/04/25
+2176,Ismail,Ahmed,Baidoa,Consumer,03/04/25
+2177,Sara,Omar,Baidoa,Consumer,28/04/24
+2178,Amal,Jama,Kismayo,Corporate,11/02/22
+2179,Nadia,Ali,Jowhar,Corporate,27/07/24
+2180,Sara,Ahmed,Hargeisa,Small Business,22/01/23
+2181,Hodan,Nur,Garowe,Consumer,07/03/25
+2182,Adam,Farah,Jowhar,Small Business,28/06/24
+2183,Hodan,Nur,Mogadishu,Consumer,17/12/23
+2184,Adam,Farah,Borama,Consumer,07/03/23
+2185,Adam,Abdi,Garowe,Consumer,08/07/23
+2186,Maryan,Omar,Mogadishu,Consumer,10/03/24
+2187,Amal,Ali,Jowhar,Consumer,02/03/23
+2188,Ayaan,Hassan,Jowhar,Consumer,26/01/22
+2189,Sara,Ibrahim,Mogadishu,Consumer,20/01/23
+2190,Maryan,Ali,Baidoa,Small Business,25/02/22
+2191,Hassan,Ibrahim,Mogadishu,Consumer,26/09/23
+2192,Yusuf,Nur,Borama,Consumer,16/04/22
+2193,Fatima,Yusuf,Jowhar,Consumer,27/02/25
+2194,Fatima,Ismail,Mogadishu,Consumer,28/04/24
+2195,Mohamed,Ibrahim,Kismayo,Consumer,01/11/23
+2196,Omar,Jama,Garowe,Consumer,11/01/23
+2197,Ibrahim,Mohamed,Kismayo,Consumer,13/01/24
+2198,Ibrahim,Jama,Borama,Small Business,24/08/24
+2199,Khadra,Adan,Mogadishu,Consumer,04/11/22
+2200,Layla,Ismail,Bosaso,Small Business,01/04/22
+2201,Hodan,Ismail,Borama,Consumer,12/03/24
+2202,Ibrahim,Farah,Baidoa,Consumer,20/04/22
+2203,Khadra,Omar,Kismayo,Small Business,08/08/23
+2204,Omar,Warsame,Kismayo,Consumer,06/12/22
+2205,Ibrahim,Abdi,Hargeisa,Consumer,05/09/24
+2206,Amal,Nur,Mogadishu,Small Business,22/12/22
+2207,Amal,Mohamed,Baidoa,Consumer,17/06/22
+2208,Hassan,Ibrahim,Bosaso,Small Business,11/07/23
+2209,Amal,Ahmed,Kismayo,Consumer,23/06/24
+2210,Samira,Omar,Kismayo,Small Business,15/04/22
+2211,Ibrahim,Mohamed,Baidoa,Consumer,30/05/22
+2212,Abdi,Abdi,Borama,Consumer,26/05/22
+2213,Khadra,Farah,Borama,Consumer,17/12/23
+2214,Maryan,Nur,Mogadishu,Consumer,23/05/24
+2215,Amal,Omar,Jowhar,Consumer,26/10/22
+2216,Omar,Abdi,Hargeisa,Consumer,05/04/25
+2217,Abdi,Yusuf,Kismayo,Consumer,08/10/23
+2218,Layla,Yusuf,Jowhar,Consumer,24/12/23
+2219,Maryan,Jama,Jowhar,Consumer,07/12/24
+2220,Mohamed,Jama,Hargeisa,Corporate,30/09/23
+2221,Ibrahim,Abdi,Jowhar,Consumer,27/08/22
+2222,Samira,Mohamed,Jowhar,Consumer,27/10/24
+2223,Adam,Jama,Borama,Consumer,09/04/23
+2224,Nadia,Nur,Borama,Consumer,29/03/23
+2225,Samira,Omar,Garowe,Corporate,23/02/24
+2226,Hassan,Mohamed,Bosaso,Consumer,15/06/24
+2227,Abdi,Jama,Mogadishu,Corporate,06/01/23
+2228,Yusuf,Hassan,Jowhar,Consumer,02/05/23
+2229,Amal,Ibrahim,Garowe,Small Business,14/06/22
+2230,Yusuf,Hassan,Bosaso,Consumer,22/02/25
+2231,Ali,Osman,Garowe,Small Business,11/07/22
+2232,Samira,Yusuf,Garowe,Consumer,31/12/23
+2233,Yusuf,Farah,Mogadishu,Consumer,02/08/22
+2234,Adam,Ali,Mogadishu,Consumer,28/07/23
+2235,Khadra,Ibrahim,Baidoa,Consumer,14/08/24
+2236,Abdi,Yusuf,Hargeisa,Corporate,16/01/23
+2237,Maryan,Mohamed,Hargeisa,Consumer,04/11/23
+2238,Mohamed,Mohamed,Baidoa,Consumer,08/03/24
+2239,Mohamed,Mohamed,Baidoa,Small Business,27/08/22
+2240,Ismail,Farah,Borama,Consumer,01/12/23
+2241,Yusuf,Hassan,Bosaso,Corporate,10/01/25
+2242,Fatima,Ali,Garowe,Small Business,20/05/23
+2243,Mohamed,Nur,Jowhar,Consumer,21/07/22
+2244,Hassan,Jama,Baidoa,Small Business,08/07/24
+2245,Yusuf,Mohamed,Kismayo,Consumer,06/02/22
+2246,Amal,Warsame,Hargeisa,Consumer,06/10/23
+2247,Ali,Osman,Baidoa,Consumer,04/02/24
+2248,Fatima,Ibrahim,Kismayo,Consumer,07/12/23
+2249,Ibrahim,Omar,Kismayo,Small Business,14/04/25
+2250,Nadia,Jama,Kismayo,Corporate,29/06/23
+2251,Hodan,Warsame,Borama,Consumer,24/06/23
+2252,Fatima,Ali,Borama,Consumer,13/10/24
+2253,Omar,Farah,Jowhar,Corporate,29/01/23
+2254,Sara,Nur,Jowhar,Consumer,12/04/24
+2255,Maryan,Nur,Kismayo,Consumer,01/12/24
+2256,Ibrahim,Ali,Bosaso,Consumer,20/08/23
+2257,Yusuf,Omar,Borama,Corporate,28/01/23
+2258,Samira,Ibrahim,Garowe,Consumer,01/12/23
+2259,Amal,Adan,Kismayo,Small Business,17/03/23
+2260,Ahmed,Omar,Garowe,Small Business,06/07/24
+2261,Nadia,Nur,Garowe,Consumer,16/11/22
+2262,Mohamed,Abdi,Kismayo,Consumer,07/07/23
+2263,Ayaan,Ibrahim,Hargeisa,Small Business,30/12/24
+2264,Abdi,Ali,Bosaso,Consumer,22/07/23
+2265,Nadia,Nur,Kismayo,Small Business,07/07/24
+2266,Hassan,Nur,Jowhar,Corporate,24/08/22
+2267,Ibrahim,Mohamed,Kismayo,Consumer,13/09/24
+2268,Hodan,Ali,Borama,Small Business,31/03/25
+2269,Fatima,Adan,Kismayo,Small Business,29/10/24
+2270,Hassan,Ali,Hargeisa,Small Business,01/03/22
+2271,Hodan,Adan,Borama,Consumer,11/06/24
+2272,Nadia,Ibrahim,Jowhar,Consumer,13/08/22
+2273,Nadia,Osman,Mogadishu,Consumer,01/12/23
+2274,Mohamed,Abdi,Mogadishu,Small Business,05/08/23
+2275,Fatima,Jama,Garowe,Consumer,20/09/24
+2276,Yusuf,Ali,Bosaso,Small Business,18/06/22
+2277,Ali,Warsame,Garowe,Consumer,21/12/24
+2278,Ismail,Yusuf,Hargeisa,Consumer,14/01/22
+2279,Amal,Ahmed,Baidoa,Consumer,13/06/22
+2280,Ibrahim,Ahmed,Jowhar,Small Business,27/01/24
+2281,Abdi,Ali,Bosaso,Consumer,17/11/24
+2282,Ibrahim,Adan,Jowhar,Consumer,22/03/23
+2283,Samira,Warsame,Mogadishu,Consumer,17/12/23
+2284,Hassan,Osman,Garowe,Small Business,02/09/24
+2285,Yusuf,Mohamed,Jowhar,Consumer,29/03/24
+2286,Ismail,Adan,Mogadishu,Consumer,14/04/22
+2287,Omar,Farah,Hargeisa,Corporate,12/01/24
+2288,Ayaan,Farah,Hargeisa,Small Business,02/03/23
+2289,Amal,Ibrahim,Baidoa,Corporate,29/01/25
+2290,Fatima,Ahmed,Jowhar,Consumer,01/10/23
+2291,Nadia,Ali,Baidoa,Consumer,29/04/24
+2292,Ali,Farah,Borama,Small Business,03/02/25
+2293,Mohamed,Ali,Bosaso,Consumer,08/02/24
+2294,Ahmed,Ibrahim,Jowhar,Small Business,04/10/22
+2295,Mohamed,Ahmed,Hargeisa,Consumer,24/12/24
+2296,Omar,Omar,Garowe,Consumer,18/06/24
+2297,Abdi,Osman,Mogadishu,Consumer,07/07/22
+2298,Ayaan,Yusuf,Kismayo,Consumer,07/03/25
+2299,Ali,Yusuf,Baidoa,Consumer,15/04/22
+2300,Samira,Farah,Kismayo,Consumer,30/06/23
+2301,Adam,Yusuf,Jowhar,Corporate,15/01/23
+2302,Samira,Nur,Garowe,Consumer,20/04/22
+2303,Amal,Osman,Baidoa,Small Business,29/06/23
+2304,Ahmed,Adan,Kismayo,Small Business,20/12/22
+2305,Ibrahim,Omar,Bosaso,Consumer,13/01/24
+2306,Omar,Osman,Garowe,Consumer,13/11/22
+2307,Omar,Nur,Mogadishu,Small Business,24/12/24
+2308,Sara,Ismail,Bosaso,Consumer,29/11/22
+2309,Layla,Adan,Garowe,Small Business,02/03/25
+2310,Yusuf,Nur,Borama,Small Business,15/08/23
+2311,Ali,Ali,Baidoa,Corporate,22/02/24
+2312,Sara,Ibrahim,Hargeisa,Consumer,24/06/23
+2313,Nadia,Jama,Mogadishu,Consumer,05/01/24
+2314,Hodan,Omar,Jowhar,Consumer,13/09/23
+2315,Yusuf,Jama,Bosaso,Consumer,11/09/23
+2316,Ismail,Ibrahim,Bosaso,Small Business,27/06/24
+2317,Ahmed,Ibrahim,Kismayo,Consumer,18/09/24
+2318,Maryan,Nur,Baidoa,Consumer,09/04/22
+2319,Ismail,Ahmed,Jowhar,Small Business,13/11/22
+2320,Khadra,Nur,Hargeisa,Consumer,03/05/22
+2321,Nadia,Jama,Garowe,Consumer,09/03/24
+2322,Ali,Nur,Hargeisa,Consumer,02/04/23
+2323,Hassan,Ali,Baidoa,Small Business,06/06/23
+2324,Sara,Nur,Baidoa,Consumer,04/06/23
+2325,Hodan,Warsame,Borama,Small Business,05/07/24
+2326,Adam,Yusuf,Borama,Consumer,18/12/23
+2327,Amal,Jama,Hargeisa,Small Business,11/11/22
+2328,Fatima,Warsame,Garowe,Small Business,10/12/23
+2329,Layla,Ahmed,Hargeisa,Consumer,11/12/23
+2330,Omar,Ibrahim,Baidoa,Consumer,09/11/24
+2331,Omar,Farah,Baidoa,Consumer,14/07/23
+2332,Samira,Osman,Kismayo,Small Business,26/08/24
+2333,Amal,Adan,Borama,Consumer,27/02/25
+2334,Adam,Yusuf,Jowhar,Consumer,01/03/25
+2335,Fatima,Adan,Jowhar,Consumer,22/12/22
+2336,Ismail,Nur,Jowhar,Consumer,13/12/24
+2337,Amal,Ismail,Kismayo,Consumer,08/06/24
+2338,Hassan,Yusuf,Mogadishu,Consumer,03/03/24
+2339,Fatima,Ali,Jowhar,Consumer,22/09/22
+2340,Mohamed,Ismail,Baidoa,Small Business,08/09/24
+2341,Mohamed,Abdi,Kismayo,Small Business,12/03/24
+2342,Amal,Hassan,Hargeisa,Consumer,12/02/22
+2343,Fatima,Hassan,Borama,Corporate,11/05/24
+2344,Fatima,Hassan,Borama,Small Business,27/02/25
+2345,Layla,Abdi,Garowe,Corporate,16/12/22
+2346,Nadia,Adan,Hargeisa,Consumer,03/02/25
+2347,Samira,Ali,Garowe,Consumer,30/06/24
+2348,Adam,Ismail,Kismayo,Consumer,01/01/22
+2349,Ahmed,Abdi,Bosaso,Small Business,07/08/23
+2350,Ali,Hassan,Jowhar,Consumer,08/03/23
+2351,Omar,Ahmed,Mogadishu,Consumer,22/02/22
+2352,Hodan,Omar,Hargeisa,Consumer,28/07/24
+2353,Sara,Ismail,Hargeisa,Consumer,04/06/23
+2354,Adam,Jama,Hargeisa,Consumer,11/02/25
+2355,Fatima,Ibrahim,Garowe,Consumer,27/05/22
+2356,Adam,Abdi,Kismayo,Consumer,04/04/25
+2357,Fatima,Ali,Hargeisa,Consumer,08/03/25
+2358,Hodan,Ali,Bosaso,Corporate,21/09/23
+2359,Ibrahim,Jama,Hargeisa,Small Business,26/10/22
+2360,Hassan,Warsame,Borama,Corporate,28/02/24
+2361,Adam,Omar,Jowhar,Small Business,29/04/24
+2362,Samira,Ismail,Mogadishu,Consumer,27/06/22
+2363,Maryan,Farah,Jowhar,Consumer,21/04/24
+2364,Omar,Yusuf,Borama,Small Business,23/03/25
+2365,Sara,Hassan,Borama,Consumer,27/05/24
+2366,Hodan,Ismail,Mogadishu,Consumer,12/02/25
+2367,Samira,Nur,Bosaso,Consumer,29/01/24
+2368,Layla,Farah,Kismayo,Consumer,27/12/24
+2369,Maryan,Warsame,Borama,Consumer,21/03/23
+2370,Omar,Hassan,Kismayo,Consumer,09/12/23
+2371,Abdi,Omar,Borama,Consumer,25/08/23
+2372,Mohamed,Osman,Baidoa,Small Business,25/05/22
+2373,Layla,Nur,Mogadishu,Consumer,02/10/22
+2374,Omar,Warsame,Borama,Consumer,24/05/23
+2375,Abdi,Adan,Baidoa,Consumer,23/01/24
+2376,Nadia,Hassan,Jowhar,Small Business,22/04/23
+2377,Omar,Omar,Garowe,Consumer,22/03/25
+2378,Nadia,Mohamed,Baidoa,Consumer,01/02/25
+2379,Amal,Farah,Hargeisa,Consumer,03/01/25
+2380,Mohamed,Farah,Borama,Consumer,25/02/25
+2381,Maryan,Yusuf,Baidoa,Corporate,28/10/23
+2382,Nadia,Jama,Kismayo,Corporate,22/07/23
+2383,Khadra,Omar,Garowe,Consumer,15/06/23
+2384,Fatima,Abdi,Bosaso,Consumer,08/06/22
+2385,Maryan,Mohamed,Borama,Small Business,12/11/23
+2386,Hodan,Osman,Hargeisa,Consumer,23/01/22
+2387,Maryan,Ahmed,Bosaso,Consumer,06/12/24
+2388,Nadia,Hassan,Baidoa,Consumer,09/06/23
+2389,Nadia,Nur,Bosaso,Corporate,30/12/23
+2390,Ayaan,Mohamed,Bosaso,Consumer,24/05/22
+2391,Layla,Omar,Garowe,Consumer,30/10/23
+2392,Khadra,Adan,Jowhar,Small Business,12/11/23
+2393,Abdi,Ibrahim,Bosaso,Consumer,30/08/24
+2394,Maryan,Hassan,Bosaso,Consumer,09/03/24
+2395,Ayaan,Ali,Borama,Corporate,26/03/22
+2396,Abdi,Farah,Jowhar,Consumer,20/02/23
+2397,Adam,Adan,Garowe,Consumer,25/11/23
+2398,Nadia,Jama,Hargeisa,Consumer,27/04/23
+2399,Sara,Omar,Baidoa,Consumer,01/04/23
+2400,Nadia,Osman,Garowe,Consumer,06/04/24
+2401,Hassan,Ali,Garowe,Consumer,24/10/22
+2402,Ahmed,Yusuf,Mogadishu,Consumer,09/02/25
+2403,Layla,Nur,Garowe,Small Business,24/01/25
+2404,Yusuf,Ismail,Jowhar,Consumer,07/08/24
+2405,Omar,Warsame,Mogadishu,Consumer,11/11/23
+2406,Sara,Ahmed,Baidoa,Consumer,13/01/23
+2407,Nadia,Ahmed,Bosaso,Small Business,25/03/25
+2408,Khadra,Adan,Borama,Consumer,25/02/23
+2409,Hassan,Ali,Borama,Consumer,15/04/22
+2410,Hassan,Ismail,Baidoa,Consumer,26/11/22
+2411,Sara,Ismail,Baidoa,Consumer,15/03/23
+2412,Yusuf,Farah,Jowhar,Consumer,01/03/25
+2413,Mohamed,Yusuf,Kismayo,Small Business,17/01/23
+2414,Ahmed,Ibrahim,Bosaso,Consumer,18/05/22
+2415,Hodan,Farah,Baidoa,Consumer,31/07/24
+2416,Ali,Mohamed,Garowe,Consumer,22/04/24
+2417,Nadia,Jama,Jowhar,Small Business,27/09/22
+2418,Ibrahim,Ahmed,Borama,Consumer,31/01/23
+2419,Yusuf,Mohamed,Hargeisa,Consumer,01/07/24
+2420,Hodan,Osman,Jowhar,Consumer,09/04/23
+2421,Nadia,Hassan,Borama,Consumer,26/03/23
+2422,Ali,Abdi,Mogadishu,Consumer,20/01/22
+2423,Amal,Omar,Jowhar,Consumer,27/08/22
+2424,Adam,Nur,Borama,Consumer,22/02/23
+2425,Amal,Yusuf,Kismayo,Consumer,20/11/24
+2426,Maryan,Farah,Jowhar,Consumer,01/02/25
+2427,Hodan,Ahmed,Jowhar,Consumer,05/07/22
+2428,Nadia,Mohamed,Bosaso,Consumer,25/02/25
+2429,Fatima,Warsame,Baidoa,Small Business,10/09/22
+2430,Abdi,Adan,Bosaso,Corporate,19/01/22
+2431,Layla,Jama,Jowhar,Corporate,13/12/23
+2432,Khadra,Jama,Baidoa,Small Business,05/03/25
+2433,Yusuf,Hassan,Borama,Consumer,11/08/22
+2434,Hassan,Omar,Hargeisa,Small Business,03/01/22
+2435,Adam,Omar,Hargeisa,Consumer,03/05/24
+2436,Hodan,Jama,Jowhar,Consumer,16/08/22
+2437,Samira,Jama,Kismayo,Consumer,01/07/24
+2438,Omar,Ismail,Mogadishu,Consumer,14/05/23
+2439,Ahmed,Farah,Borama,Small Business,05/06/23
+2440,Ismail,Ismail,Baidoa,Consumer,03/12/23
+2441,Ahmed,Yusuf,Jowhar,Consumer,05/07/24
+2442,Mohamed,Ibrahim,Borama,Corporate,08/03/25
+2443,Ahmed,Osman,Jowhar,Consumer,18/10/22
+2444,Amal,Warsame,Kismayo,Consumer,12/12/24
+2445,Ibrahim,Osman,Garowe,Corporate,07/02/25
+2446,Amal,Farah,Garowe,Consumer,16/12/23
+2447,Hassan,Mohamed,Kismayo,Consumer,05/08/24
+2448,Ayaan,Abdi,Baidoa,Consumer,10/10/23
+2449,Mohamed,Jama,Bosaso,Consumer,24/10/24
+2450,Mohamed,Ali,Kismayo,Small Business,15/11/23
+2451,Ali,Ibrahim,Jowhar,Consumer,19/05/24
+2452,Samira,Yusuf,Baidoa,Consumer,06/12/24
+2453,Ibrahim,Hassan,Hargeisa,Consumer,04/04/22
+2454,Ahmed,Ibrahim,Kismayo,Consumer,28/07/24
+2455,Fatima,Jama,Baidoa,Corporate,14/07/23
+2456,Ismail,Ahmed,Kismayo,Consumer,01/08/22
+2457,Ibrahim,Yusuf,Kismayo,Consumer,12/03/23
+2458,Yusuf,Abdi,Bosaso,Consumer,01/05/24
+2459,Sara,Ahmed,Bosaso,Small Business,23/05/23
+2460,Ayaan,Ibrahim,Jowhar,Corporate,15/04/24
+2461,Layla,Ali,Baidoa,Consumer,13/10/23
+2462,Samira,Ali,Baidoa,Consumer,24/07/22
+2463,Samira,Ismail,Mogadishu,Consumer,16/01/23
+2464,Khadra,Abdi,Kismayo,Small Business,01/01/25
+2465,Sara,Omar,Garowe,Consumer,04/01/25
+2466,Hodan,Nur,Kismayo,Small Business,18/03/22
+2467,Ali,Warsame,Kismayo,Consumer,26/03/24
+2468,Hodan,Jama,Baidoa,Small Business,07/02/24
+2469,Ahmed,Hassan,Kismayo,Consumer,14/02/23
+2470,Amal,Jama,Borama,Consumer,16/04/22
+2471,Fatima,Omar,Kismayo,Consumer,05/07/23
+2472,Nadia,Osman,Borama,Consumer,05/04/24
+2473,Adam,Ismail,Bosaso,Corporate,29/03/22
+2474,Yusuf,Ismail,Garowe,Small Business,30/05/24
+2475,Samira,Osman,Jowhar,Small Business,05/01/25
+2476,Sara,Adan,Baidoa,Consumer,05/01/25
+2477,Ismail,Osman,Kismayo,Consumer,24/06/23
+2478,Hodan,Ali,Borama,Small Business,02/09/22
+2479,Samira,Ali,Borama,Consumer,01/08/23
+2480,Ali,Mohamed,Bosaso,Consumer,08/09/24
+2481,Ismail,Ahmed,Borama,Consumer,18/12/23
+2482,Sara,Ibrahim,Jowhar,Consumer,22/05/22
+2483,Fatima,Hassan,Hargeisa,Consumer,11/06/24
+2484,Amal,Abdi,Mogadishu,Consumer,12/01/25
+2485,Ibrahim,Ibrahim,Jowhar,Consumer,12/03/25
+2486,Samira,Jama,Garowe,Corporate,18/12/22
+2487,Abdi,Mohamed,Jowhar,Consumer,29/06/23
+2488,Omar,Ali,Bosaso,Consumer,01/07/24
+2489,Ismail,Ismail,Bosaso,Consumer,01/06/22
+2490,Layla,Abdi,Jowhar,Small Business,27/03/25
+2491,Khadra,Ali,Kismayo,Consumer,15/10/23
+2492,Omar,Nur,Hargeisa,Consumer,15/08/24
+2493,Fatima,Hassan,Kismayo,Consumer,02/02/24
+2494,Ayaan,Ahmed,Kismayo,Consumer,16/09/23
+2495,Layla,Adan,Jowhar,Consumer,18/10/23
+2496,Samira,Ibrahim,Baidoa,Small Business,26/03/23
+2497,Hodan,Ibrahim,Baidoa,Small Business,22/12/23
+2498,Fatima,Osman,Baidoa,Consumer,12/02/22
+2499,Amal,Omar,Hargeisa,Consumer,21/09/22
+2500,Ibrahim,Osman,Kismayo,Corporate,23/10/24
+2501,Mohamed,Nur,Mogadishu,Consumer,19/08/23
+2502,Samira,Abdi,Garowe,Small Business,05/11/24
+2503,Ibrahim,Warsame,Baidoa,Consumer,18/12/24
+2504,Abdi,Osman,Baidoa,Corporate,09/10/24
+2505,Maryan,Adan,Bosaso,Small Business,26/06/22
+2506,Ali,Mohamed,Kismayo,Corporate,04/03/22
+2507,Amal,Osman,Kismayo,Small Business,15/08/24
+2508,Maryan,Osman,Hargeisa,Consumer,29/09/24
+2509,Samira,Warsame,Hargeisa,Corporate,15/07/23
+2510,Ali,Omar,Baidoa,Consumer,12/08/24
+2511,Mohamed,Hassan,Kismayo,Consumer,29/04/24
+2512,Ismail,Mohamed,Mogadishu,Small Business,27/08/23
+2513,Yusuf,Osman,Garowe,Small Business,29/08/23
+2514,Fatima,Nur,Jowhar,Corporate,09/04/24
+2515,Ibrahim,Ismail,Kismayo,Consumer,16/01/24
+2516,Fatima,Ahmed,Bosaso,Small Business,12/07/23
+2517,Ismail,Adan,Jowhar,Small Business,05/03/22
+2518,Ali,Warsame,Kismayo,Consumer,30/07/24
+2519,Samira,Ahmed,Borama,Consumer,06/09/22
+2520,Ali,Warsame,Hargeisa,Consumer,28/07/24
+2521,Yusuf,Nur,Bosaso,Consumer,06/06/22
+2522,Amal,Ahmed,Garowe,Corporate,05/01/24
+2523,Ibrahim,Warsame,Baidoa,Consumer,11/09/24
+2524,Ismail,Jama,Bosaso,Small Business,16/01/25
+2525,Ahmed,Ahmed,Kismayo,Corporate,25/12/24
+2526,Adam,Omar,Baidoa,Consumer,24/10/23
+2527,Layla,Yusuf,Kismayo,Small Business,09/11/24
+2528,Abdi,Mohamed,Baidoa,Consumer,02/02/22
+2529,Hodan,Abdi,Garowe,Small Business,12/07/23
+2530,Maryan,Hassan,Hargeisa,Consumer,14/03/22
+2531,Sara,Jama,Garowe,Corporate,04/04/24
+2532,Nadia,Farah,Borama,Consumer,02/03/25
+2533,Amal,Ali,Mogadishu,Consumer,14/12/24
+2534,Maryan,Nur,Hargeisa,Small Business,02/03/22
+2535,Mohamed,Nur,Garowe,Consumer,29/09/22
+2536,Mohamed,Osman,Borama,Consumer,03/09/22
+2537,Ali,Ismail,Mogadishu,Consumer,14/04/25
+2538,Samira,Adan,Borama,Small Business,20/09/23
+2539,Layla,Abdi,Kismayo,Consumer,06/12/23
+2540,Sara,Ali,Jowhar,Consumer,24/10/23
+2541,Nadia,Nur,Kismayo,Consumer,28/02/25
+2542,Ayaan,Mohamed,Baidoa,Consumer,30/01/25
+2543,Layla,Abdi,Hargeisa,Consumer,06/11/22
+2544,Adam,Ahmed,Kismayo,Consumer,10/05/23
+2545,Maryan,Ahmed,Bosaso,Consumer,04/12/22
+2546,Sara,Farah,Borama,Consumer,02/08/23
+2547,Khadra,Ali,Hargeisa,Consumer,10/01/22
+2548,Adam,Nur,Jowhar,Small Business,18/02/22
+2549,Amal,Hassan,Bosaso,Consumer,15/09/23
+2550,Ibrahim,Nur,Kismayo,Consumer,01/01/24
+2551,Ali,Mohamed,Baidoa,Small Business,05/03/24
+2552,Samira,Ahmed,Garowe,Consumer,28/08/24
+2553,Abdi,Osman,Baidoa,Small Business,13/05/22
+2554,Ismail,Yusuf,Bosaso,Consumer,24/03/22
+2555,Ayaan,Omar,Mogadishu,Consumer,26/02/22
+2556,Hassan,Omar,Kismayo,Consumer,11/01/23
+2557,Maryan,Warsame,Bosaso,Small Business,15/12/22
+2558,Mohamed,Hassan,Mogadishu,Small Business,28/09/22
+2559,Ayaan,Nur,Mogadishu,Consumer,21/04/22
+2560,Hodan,Omar,Borama,Consumer,18/05/24
+2561,Ayaan,Warsame,Hargeisa,Corporate,05/06/24
+2562,Ayaan,Ali,Borama,Consumer,17/03/22
+2563,Adam,Ahmed,Kismayo,Consumer,27/03/25
+2564,Nadia,Adan,Mogadishu,Corporate,25/11/22
+2565,Ayaan,Ismail,Jowhar,Small Business,02/05/22
+2566,Nadia,Jama,Bosaso,Consumer,10/02/22
+2567,Ismail,Ahmed,Garowe,Small Business,05/04/25
+2568,Yusuf,Jama,Mogadishu,Small Business,10/07/24
+2569,Hodan,Osman,Bosaso,Consumer,04/10/23
+2570,Layla,Yusuf,Jowhar,Consumer,12/11/24
+2571,Yusuf,Abdi,Garowe,Consumer,06/10/22
+2572,Ali,Omar,Borama,Corporate,02/02/24
+2573,Mohamed,Ali,Borama,Small Business,14/04/23
+2574,Samira,Jama,Hargeisa,Consumer,09/01/22
+2575,Hodan,Ismail,Bosaso,Small Business,13/01/22
+2576,Hassan,Ibrahim,Mogadishu,Consumer,12/07/24
+2577,Ibrahim,Nur,Baidoa,Consumer,11/07/24
+2578,Amal,Omar,Borama,Consumer,11/12/24
+2579,Maryan,Nur,Borama,Consumer,10/12/24
+2580,Sara,Ismail,Hargeisa,Small Business,15/10/23
+2581,Fatima,Hassan,Garowe,Consumer,13/09/23
+2582,Layla,Osman,Hargeisa,Small Business,15/07/22
+2583,Adam,Abdi,Jowhar,Consumer,21/02/23
+2584,Layla,Omar,Mogadishu,Consumer,26/10/23
+2585,Adam,Nur,Bosaso,Corporate,28/05/22
+2586,Yusuf,Ali,Kismayo,Consumer,27/09/24
+2587,Adam,Omar,Kismayo,Consumer,30/12/22
+2588,Mohamed,Jama,Bosaso,Consumer,06/02/23
+2589,Ibrahim,Hassan,Garowe,Small Business,29/08/23
+2590,Maryan,Ibrahim,Jowhar,Consumer,17/08/22
+2591,Maryan,Mohamed,Borama,Consumer,21/06/23
+2592,Mohamed,Farah,Garowe,Consumer,25/09/22
+2593,Ismail,Ibrahim,Borama,Consumer,31/10/24
+2594,Samira,Warsame,Borama,Small Business,06/05/22
+2595,Yusuf,Omar,Kismayo,Consumer,02/11/22
+2596,Sara,Ahmed,Garowe,Consumer,17/01/25
+2597,Ismail,Yusuf,Jowhar,Consumer,20/09/23
+2598,Abdi,Ahmed,Hargeisa,Consumer,20/11/23
+2599,Ahmed,Ibrahim,Borama,Corporate,03/11/24
+2600,Layla,Jama,Baidoa,Consumer,08/10/22
+2601,Fatima,Ahmed,Baidoa,Corporate,19/03/23
+2602,Adam,Ali,Hargeisa,Consumer,16/04/24
+2603,Hassan,Ahmed,Baidoa,Consumer,24/01/23
+2604,Ali,Abdi,Mogadishu,Small Business,09/09/23
+2605,Sara,Mohamed,Borama,Consumer,27/05/22
+2606,Mohamed,Omar,Hargeisa,Small Business,05/06/23
+2607,Ibrahim,Ismail,Garowe,Corporate,22/09/23
+2608,Ibrahim,Osman,Borama,Consumer,10/03/23
+2609,Nadia,Ahmed,Hargeisa,Consumer,24/05/22
+2610,Nadia,Hassan,Kismayo,Small Business,16/10/22
+2611,Khadra,Osman,Jowhar,Consumer,14/01/22
+2612,Khadra,Mohamed,Garowe,Consumer,14/09/22
+2613,Ali,Nur,Jowhar,Consumer,07/05/24
+2614,Ahmed,Ismail,Kismayo,Consumer,31/07/24
+2615,Nadia,Jama,Borama,Small Business,10/04/25
+2616,Maryan,Mohamed,Garowe,Consumer,09/04/23
+2617,Khadra,Ahmed,Jowhar,Consumer,27/09/22
+2618,Ibrahim,Mohamed,Baidoa,Consumer,21/03/25
+2619,Mohamed,Osman,Jowhar,Consumer,15/09/23
+2620,Layla,Yusuf,Hargeisa,Consumer,13/03/22
+2621,Mohamed,Jama,Borama,Small Business,15/03/22
+2622,Khadra,Ahmed,Mogadishu,Consumer,21/12/22
+2623,Omar,Ali,Jowhar,Small Business,12/05/23
+2624,Adam,Ibrahim,Garowe,Small Business,14/09/24
+2625,Fatima,Abdi,Garowe,Consumer,03/08/23
+2626,Hassan,Farah,Bosaso,Consumer,28/06/24
+2627,Khadra,Adan,Jowhar,Consumer,08/01/23
+2628,Fatima,Warsame,Borama,Consumer,28/12/22
+2629,Samira,Jama,Borama,Small Business,03/04/22
+2630,Ayaan,Mohamed,Kismayo,Small Business,20/11/22
+2631,Yusuf,Ali,Bosaso,Consumer,19/01/23
+2632,Ibrahim,Omar,Jowhar,Consumer,29/07/23
+2633,Amal,Omar,Baidoa,Corporate,06/01/24
+2634,Ismail,Warsame,Kismayo,Corporate,07/01/24
+2635,Omar,Jama,Bosaso,Consumer,12/12/22
+2636,Ahmed,Jama,Jowhar,Consumer,31/01/25
+2637,Ibrahim,Abdi,Jowhar,Consumer,20/12/23
+2638,Ismail,Mohamed,Kismayo,Corporate,20/02/24
+2639,Mohamed,Ismail,Baidoa,Consumer,16/10/24
+2640,Amal,Yusuf,Bosaso,Consumer,26/10/23
+2641,Khadra,Warsame,Jowhar,Consumer,23/08/23
+2642,Adam,Abdi,Jowhar,Consumer,11/01/22
+2643,Ahmed,Mohamed,Bosaso,Consumer,06/07/22
+2644,Hodan,Osman,Mogadishu,Corporate,27/12/23
+2645,Ahmed,Ali,Kismayo,Consumer,04/11/24
+2646,Hodan,Adan,Kismayo,Consumer,17/02/24
+2647,Samira,Ibrahim,Garowe,Consumer,15/02/23
+2648,Hodan,Yusuf,Baidoa,Consumer,13/08/24
+2649,Ahmed,Ismail,Hargeisa,Consumer,08/08/23
+2650,Layla,Osman,Mogadishu,Consumer,11/12/24
+2651,Yusuf,Osman,Bosaso,Consumer,17/11/24
+2652,Hassan,Farah,Bosaso,Consumer,31/07/23
+2653,Khadra,Omar,Bosaso,Consumer,06/11/24
+2654,Khadra,Hassan,Mogadishu,Consumer,15/09/24
+2655,Ibrahim,Ali,Jowhar,Corporate,13/01/24
+2656,Fatima,Omar,Bosaso,Corporate,01/02/25
+2657,Nadia,Ahmed,Bosaso,Consumer,23/07/22
+2658,Mohamed,Adan,Baidoa,Consumer,12/12/24
+2659,Maryan,Osman,Borama,Corporate,31/08/24
+2660,Samira,Hassan,Borama,Consumer,28/07/24
+2661,Ayaan,Jama,Garowe,Small Business,13/12/24
+2662,Fatima,Omar,Garowe,Corporate,20/11/24
+2663,Maryan,Ismail,Bosaso,Consumer,04/03/25
+2664,Ahmed,Ismail,Baidoa,Consumer,17/12/24
+2665,Abdi,Ismail,Bosaso,Corporate,15/04/22
+2666,Hassan,Abdi,Garowe,Consumer,10/09/22
+2667,Ibrahim,Yusuf,Mogadishu,Consumer,22/10/22
+2668,Ali,Nur,Mogadishu,Consumer,30/10/23
+2669,Ali,Omar,Jowhar,Consumer,27/03/25
+2670,Hodan,Ismail,Hargeisa,Small Business,03/07/23
+2671,Omar,Farah,Borama,Small Business,23/09/23
+2672,Omar,Ibrahim,Baidoa,Corporate,26/12/24
+2673,Layla,Abdi,Kismayo,Consumer,26/10/22
+2674,Nadia,Nur,Borama,Consumer,11/04/22
+2675,Adam,Ali,Kismayo,Consumer,15/12/24
+2676,Samira,Ali,Hargeisa,Consumer,28/11/22
+2677,Ali,Ali,Hargeisa,Consumer,15/04/24
+2678,Yusuf,Ali,Bosaso,Corporate,28/01/23
+2679,Ismail,Ibrahim,Garowe,Small Business,23/05/24
+2680,Hodan,Omar,Hargeisa,Consumer,16/01/23
+2681,Yusuf,Ismail,Hargeisa,Consumer,02/04/22
+2682,Layla,Mohamed,Kismayo,Consumer,23/03/23
+2683,Amal,Omar,Garowe,Consumer,19/04/22
+2684,Hodan,Osman,Hargeisa,Small Business,13/11/22
+2685,Fatima,Ahmed,Borama,Consumer,06/04/25
+2686,Omar,Nur,Jowhar,Corporate,18/03/23
+2687,Omar,Ismail,Hargeisa,Consumer,06/08/22
+2688,Ayaan,Adan,Jowhar,Consumer,04/11/23
+2689,Maryan,Nur,Garowe,Small Business,05/10/22
+2690,Ibrahim,Ismail,Bosaso,Consumer,05/10/24
+2691,Ahmed,Yusuf,Baidoa,Consumer,23/07/23
+2692,Nadia,Hassan,Garowe,Consumer,06/10/24
+2693,Samira,Mohamed,Kismayo,Consumer,24/05/24
+2694,Sara,Nur,Baidoa,Small Business,11/04/23
+2695,Hassan,Mohamed,Borama,Consumer,18/04/24
+2696,Fatima,Osman,Mogadishu,Small Business,24/01/24
+2697,Ali,Omar,Jowhar,Consumer,17/04/24
+2698,Abdi,Mohamed,Jowhar,Consumer,30/01/22
+2699,Hassan,Warsame,Jowhar,Small Business,25/12/22
+2700,Hassan,Warsame,Garowe,Consumer,27/03/22
+2701,Ibrahim,Adan,Jowhar,Consumer,17/01/24
+2702,Adam,Ahmed,Bosaso,Consumer,09/11/22
+2703,Ayaan,Jama,Jowhar,Consumer,31/12/22
+2704,Omar,Hassan,Kismayo,Consumer,23/06/24
+2705,Ismail,Farah,Borama,Consumer,29/11/23
+2706,Maryan,Ibrahim,Jowhar,Consumer,11/05/22
+2707,Sara,Omar,Jowhar,Consumer,13/03/24
+2708,Ibrahim,Ibrahim,Baidoa,Corporate,28/02/24
+2709,Ayaan,Adan,Borama,Consumer,17/12/22
+2710,Ismail,Farah,Jowhar,Small Business,29/06/22
+2711,Sara,Adan,Garowe,Consumer,01/04/25
+2712,Omar,Ismail,Hargeisa,Consumer,24/01/25
+2713,Samira,Omar,Bosaso,Small Business,13/02/24
+2714,Omar,Omar,Garowe,Consumer,25/05/23
+2715,Ibrahim,Hassan,Mogadishu,Small Business,31/12/22
+2716,Omar,Ibrahim,Garowe,Consumer,07/09/24
+2717,Amal,Warsame,Baidoa,Consumer,19/12/22
+2718,Amal,Ali,Baidoa,Consumer,10/03/24
+2719,Ibrahim,Ibrahim,Jowhar,Consumer,11/01/25
+2720,Samira,Yusuf,Garowe,Small Business,16/02/23
+2721,Samira,Adan,Baidoa,Consumer,05/01/24
+2722,Layla,Yusuf,Hargeisa,Corporate,07/09/24
+2723,Ibrahim,Omar,Borama,Corporate,28/04/22
+2724,Ismail,Ali,Garowe,Consumer,27/04/23
+2725,Mohamed,Abdi,Bosaso,Consumer,11/07/22
+2726,Ali,Farah,Hargeisa,Small Business,14/08/23
+2727,Hodan,Ahmed,Jowhar,Corporate,13/08/23
+2728,Adam,Ali,Borama,Consumer,21/10/23
+2729,Omar,Ismail,Bosaso,Consumer,17/04/22
+2730,Ismail,Ahmed,Jowhar,Consumer,17/01/23
+2731,Ayaan,Nur,Bosaso,Small Business,22/02/24
+2732,Fatima,Ibrahim,Jowhar,Consumer,25/01/23
+2733,Layla,Ibrahim,Bosaso,Small Business,01/09/22
+2734,Omar,Ahmed,Borama,Consumer,08/08/23
+2735,Omar,Jama,Hargeisa,Consumer,18/05/24
+2736,Ayaan,Farah,Bosaso,Consumer,13/04/23
+2737,Amal,Ismail,Bosaso,Consumer,15/05/24
+2738,Khadra,Ali,Kismayo,Consumer,22/07/24
+2739,Ali,Abdi,Garowe,Consumer,27/08/23
+2740,Ibrahim,Omar,Borama,Consumer,11/10/24
+2741,Hassan,Hassan,Jowhar,Consumer,01/01/25
+2742,Ismail,Ismail,Borama,Consumer,09/05/24
+2743,Mohamed,Ibrahim,Baidoa,Corporate,13/01/22
+2744,Sara,Yusuf,Jowhar,Consumer,26/10/22
+2745,Hodan,Farah,Borama,Consumer,04/01/25
+2746,Mohamed,Hassan,Hargeisa,Consumer,10/12/24
+2747,Yusuf,Adan,Jowhar,Corporate,26/02/24
+2748,Samira,Adan,Jowhar,Consumer,29/05/22
+2749,Sara,Abdi,Borama,Small Business,02/05/22
+2750,Mohamed,Adan,Jowhar,Small Business,22/06/23
+2751,Ibrahim,Ismail,Kismayo,Consumer,25/03/25
+2752,Layla,Mohamed,Garowe,Consumer,11/01/23
+2753,Ismail,Osman,Jowhar,Small Business,23/03/22
+2754,Nadia,Omar,Garowe,Consumer,07/05/23
+2755,Ismail,Ibrahim,Borama,Consumer,22/12/22
+2756,Abdi,Omar,Bosaso,Small Business,13/07/24
+2757,Mohamed,Adan,Mogadishu,Consumer,03/12/24
+2758,Hassan,Jama,Mogadishu,Small Business,01/10/24
+2759,Maryan,Nur,Bosaso,Consumer,03/05/22
+2760,Mohamed,Nur,Bosaso,Small Business,09/12/23
+2761,Ayaan,Hassan,Bosaso,Consumer,26/11/22
+2762,Maryan,Nur,Hargeisa,Consumer,17/09/24
+2763,Layla,Nur,Mogadishu,Consumer,19/11/22
+2764,Omar,Omar,Bosaso,Corporate,08/02/25
+2765,Samira,Osman,Hargeisa,Consumer,09/02/24
+2766,Samira,Mohamed,Baidoa,Consumer,17/01/25
+2767,Hodan,Hassan,Jowhar,Consumer,09/03/23
+2768,Ayaan,Ibrahim,Hargeisa,Consumer,11/12/23
+2769,Sara,Ali,Mogadishu,Consumer,04/03/24
+2770,Hassan,Yusuf,Borama,Consumer,13/12/23
+2771,Mohamed,Hassan,Baidoa,Consumer,27/01/25
+2772,Mohamed,Warsame,Mogadishu,Consumer,23/06/23
+2773,Amal,Jama,Jowhar,Consumer,24/08/23
+2774,Maryan,Mohamed,Hargeisa,Consumer,15/03/25
+2775,Samira,Jama,Kismayo,Small Business,14/09/22
+2776,Maryan,Hassan,Garowe,Consumer,20/05/24
+2777,Amal,Hassan,Jowhar,Consumer,17/06/24
+2778,Ibrahim,Warsame,Mogadishu,Consumer,19/03/24
+2779,Maryan,Nur,Bosaso,Corporate,08/11/23
+2780,Ali,Ibrahim,Hargeisa,Corporate,28/09/22
+2781,Ahmed,Ismail,Bosaso,Small Business,04/07/23
+2782,Ayaan,Ismail,Bosaso,Consumer,11/02/25
+2783,Ayaan,Jama,Bosaso,Consumer,22/07/23
+2784,Khadra,Hassan,Bosaso,Consumer,12/09/24
+2785,Abdi,Yusuf,Bosaso,Consumer,25/12/22
+2786,Ali,Omar,Baidoa,Consumer,07/04/25
+2787,Abdi,Ibrahim,Mogadishu,Small Business,08/03/24
+2788,Omar,Yusuf,Jowhar,Small Business,05/06/24
+2789,Adam,Adan,Mogadishu,Small Business,30/07/22
+2790,Hodan,Ibrahim,Jowhar,Consumer,14/10/22
+2791,Mohamed,Adan,Garowe,Small Business,13/01/24
+2792,Layla,Yusuf,Hargeisa,Consumer,12/11/24
+2793,Adam,Osman,Kismayo,Consumer,06/02/25
+2794,Ayaan,Mohamed,Baidoa,Small Business,23/10/22
+2795,Adam,Nur,Hargeisa,Consumer,06/01/22
+2796,Abdi,Yusuf,Baidoa,Consumer,04/07/23
+2797,Nadia,Ahmed,Jowhar,Consumer,12/11/23
+2798,Adam,Yusuf,Mogadishu,Small Business,05/03/24
+2799,Nadia,Ali,Bosaso,Small Business,22/07/22
+2800,Adam,Ali,Garowe,Consumer,21/11/22
+2801,Sara,Farah,Garowe,Small Business,04/04/24
+2802,Ahmed,Adan,Borama,Consumer,01/09/22
+2803,Hodan,Ahmed,Kismayo,Consumer,23/11/22
+2804,Layla,Nur,Garowe,Small Business,13/09/24
+2805,Ali,Ahmed,Bosaso,Small Business,06/12/24
+2806,Ahmed,Omar,Mogadishu,Corporate,31/01/24
+2807,Layla,Ahmed,Kismayo,Consumer,02/11/24
+2808,Khadra,Omar,Jowhar,Small Business,25/06/24
+2809,Layla,Farah,Hargeisa,Consumer,31/12/22
+2810,Hodan,Farah,Jowhar,Corporate,14/03/22
+2811,Mohamed,Mohamed,Bosaso,Consumer,05/12/24
+2812,Nadia,Ismail,Bosaso,Small Business,01/10/22
+2813,Adam,Ali,Garowe,Consumer,27/07/22
+2814,Khadra,Yusuf,Kismayo,Consumer,04/05/22
+2815,Nadia,Yusuf,Mogadishu,Consumer,30/10/24
+2816,Sara,Adan,Jowhar,Consumer,27/06/23
+2817,Ayaan,Warsame,Borama,Consumer,01/03/22
+2818,Yusuf,Warsame,Jowhar,Small Business,17/06/24
+2819,Samira,Abdi,Baidoa,Consumer,04/06/24
+2820,Ayaan,Ibrahim,Baidoa,Consumer,21/02/24
+2821,Ibrahim,Mohamed,Mogadishu,Consumer,18/03/23
+2822,Yusuf,Abdi,Mogadishu,Consumer,29/06/24
+2823,Samira,Abdi,Baidoa,Consumer,22/10/24
+2824,Khadra,Hassan,Borama,Consumer,11/04/24
+2825,Ayaan,Adan,Kismayo,Consumer,04/10/24
+2826,Amal,Hassan,Baidoa,Consumer,18/09/23
+2827,Amal,Jama,Mogadishu,Consumer,03/04/25
+2828,Fatima,Adan,Garowe,Consumer,24/09/24
+2829,Ibrahim,Abdi,Hargeisa,Consumer,04/01/24
+2830,Layla,Ahmed,Borama,Consumer,01/04/22
+2831,Sara,Ibrahim,Bosaso,Consumer,16/06/22
+2832,Fatima,Ismail,Borama,Corporate,16/08/24
+2833,Maryan,Mohamed,Garowe,Small Business,26/07/22
+2834,Ali,Adan,Garowe,Small Business,24/12/24
+2835,Ali,Ismail,Bosaso,Consumer,31/05/23
+2836,Hassan,Abdi,Jowhar,Small Business,26/03/25
+2837,Hodan,Nur,Mogadishu,Small Business,17/01/24
+2838,Ali,Osman,Baidoa,Small Business,02/11/22
+2839,Adam,Yusuf,Jowhar,Consumer,30/01/23
+2840,Fatima,Ibrahim,Kismayo,Consumer,02/01/25
+2841,Maryan,Hassan,Borama,Small Business,06/07/22
+2842,Abdi,Jama,Bosaso,Consumer,15/09/23
+2843,Hodan,Yusuf,Borama,Consumer,31/12/23
+2844,Layla,Ismail,Jowhar,Consumer,28/08/22
+2845,Ibrahim,Adan,Garowe,Consumer,17/06/23
+2846,Omar,Hassan,Baidoa,Consumer,21/05/22
+2847,Hodan,Hassan,Borama,Consumer,19/05/22
+2848,Abdi,Ibrahim,Kismayo,Consumer,04/04/23
+2849,Omar,Hassan,Garowe,Consumer,11/03/22
+2850,Samira,Ismail,Kismayo,Consumer,20/01/23
+2851,Ibrahim,Osman,Baidoa,Consumer,22/09/23
+2852,Ahmed,Farah,Borama,Consumer,17/07/22
+2853,Samira,Jama,Hargeisa,Small Business,24/07/22
+2854,Sara,Ali,Jowhar,Small Business,22/07/23
+2855,Abdi,Ismail,Borama,Consumer,08/09/24
+2856,Layla,Farah,Jowhar,Consumer,15/03/24
+2857,Ali,Ismail,Baidoa,Consumer,08/05/24
+2858,Mohamed,Ali,Borama,Small Business,31/05/24
+2859,Ibrahim,Warsame,Jowhar,Consumer,31/08/24
+2860,Sara,Nur,Bosaso,Consumer,02/10/23
+2861,Nadia,Warsame,Jowhar,Consumer,21/11/22
+2862,Sara,Hassan,Borama,Consumer,18/03/23
+2863,Abdi,Mohamed,Mogadishu,Small Business,14/03/24
+2864,Samira,Mohamed,Borama,Small Business,15/10/22
+2865,Samira,Ali,Borama,Consumer,14/08/22
+2866,Ahmed,Yusuf,Jowhar,Consumer,23/12/24
+2867,Sara,Ibrahim,Kismayo,Consumer,24/08/24
+2868,Khadra,Hassan,Hargeisa,Consumer,26/07/24
+2869,Samira,Ibrahim,Kismayo,Consumer,14/07/23
+2870,Ahmed,Farah,Jowhar,Consumer,15/12/23
+2871,Nadia,Mohamed,Kismayo,Consumer,13/05/23
+2872,Khadra,Ahmed,Garowe,Consumer,28/04/24
+2873,Hodan,Jama,Mogadishu,Corporate,14/07/24
+2874,Ali,Farah,Kismayo,Consumer,01/03/22
+2875,Ahmed,Nur,Bosaso,Small Business,14/09/22
+2876,Abdi,Jama,Baidoa,Small Business,31/07/23
+2877,Ismail,Osman,Bosaso,Consumer,27/08/22
+2878,Ali,Farah,Baidoa,Small Business,07/02/22
+2879,Samira,Ali,Borama,Consumer,25/01/22
+2880,Fatima,Osman,Garowe,Consumer,14/02/23
+2881,Maryan,Omar,Mogadishu,Consumer,06/04/23
+2882,Abdi,Farah,Bosaso,Corporate,14/09/24
+2883,Hassan,Osman,Mogadishu,Consumer,23/12/22
+2884,Ahmed,Hassan,Bosaso,Consumer,18/01/23
+2885,Mohamed,Jama,Borama,Corporate,27/03/25
+2886,Hodan,Abdi,Baidoa,Consumer,23/07/23
+2887,Amal,Abdi,Hargeisa,Small Business,07/12/24
+2888,Nadia,Hassan,Garowe,Small Business,09/03/23
+2889,Ahmed,Ismail,Bosaso,Small Business,25/02/22
+2890,Sara,Omar,Bosaso,Corporate,31/07/23
+2891,Yusuf,Nur,Borama,Corporate,25/09/22
+2892,Ibrahim,Omar,Garowe,Consumer,10/03/22
+2893,Hassan,Ali,Baidoa,Small Business,20/06/24
+2894,Yusuf,Mohamed,Baidoa,Consumer,03/03/24
+2895,Nadia,Ibrahim,Bosaso,Consumer,14/09/22
+2896,Yusuf,Jama,Hargeisa,Consumer,03/11/23
+2897,Amal,Omar,Hargeisa,Small Business,05/05/23
+2898,Hassan,Ahmed,Mogadishu,Corporate,16/01/24
+2899,Hassan,Ali,Garowe,Corporate,18/02/22
+2900,Ahmed,Warsame,Garowe,Consumer,12/11/22
+2901,Ismail,Yusuf,Baidoa,Consumer,17/02/23
+2902,Ahmed,Warsame,Mogadishu,Consumer,10/03/23
+2903,Yusuf,Nur,Borama,Small Business,22/10/24
+2904,Ayaan,Ali,Garowe,Small Business,14/03/25
+2905,Ibrahim,Jama,Mogadishu,Consumer,24/02/23
+2906,Nadia,Osman,Mogadishu,Consumer,23/04/24
+2907,Hassan,Farah,Bosaso,Consumer,04/07/24
+2908,Samira,Ibrahim,Baidoa,Consumer,10/03/23
+2909,Nadia,Yusuf,Mogadishu,Corporate,05/10/23
+2910,Adam,Warsame,Jowhar,Consumer,26/02/22
+2911,Adam,Ismail,Hargeisa,Consumer,21/08/24
+2912,Samira,Yusuf,Jowhar,Consumer,03/09/24
+2913,Hassan,Ahmed,Hargeisa,Consumer,15/02/22
+2914,Hassan,Ahmed,Kismayo,Corporate,08/04/25
+2915,Maryan,Osman,Baidoa,Consumer,21/02/23
+2916,Abdi,Nur,Bosaso,Consumer,27/04/24
+2917,Amal,Ahmed,Borama,Consumer,19/05/22
+2918,Omar,Ali,Jowhar,Small Business,04/09/22
+2919,Ahmed,Ibrahim,Jowhar,Small Business,17/03/25
+2920,Mohamed,Jama,Kismayo,Small Business,18/08/22
+2921,Khadra,Osman,Hargeisa,Consumer,02/03/24
+2922,Ahmed,Ali,Bosaso,Consumer,29/09/23
+2923,Yusuf,Abdi,Kismayo,Consumer,09/01/23
+2924,Hassan,Ismail,Baidoa,Small Business,08/01/25
+2925,Mohamed,Farah,Bosaso,Consumer,08/01/24
+2926,Khadra,Adan,Baidoa,Consumer,24/12/24
+2927,Ahmed,Farah,Mogadishu,Small Business,29/03/22
+2928,Hassan,Ahmed,Garowe,Small Business,16/01/25
+2929,Ayaan,Abdi,Mogadishu,Consumer,14/12/23
+2930,Mohamed,Omar,Baidoa,Consumer,24/08/23
+2931,Omar,Omar,Jowhar,Consumer,23/06/23
+2932,Samira,Jama,Bosaso,Small Business,02/08/22
+2933,Amal,Ahmed,Hargeisa,Small Business,15/03/22
+2934,Fatima,Warsame,Borama,Consumer,02/03/22
+2935,Ibrahim,Ali,Hargeisa,Consumer,29/11/23
+2936,Hodan,Ahmed,Bosaso,Small Business,12/01/22
+2937,Ayaan,Mohamed,Mogadishu,Small Business,24/03/24
+2938,Amal,Yusuf,Borama,Consumer,01/02/22
+2939,Abdi,Jama,Bosaso,Consumer,29/03/25
+2940,Omar,Farah,Baidoa,Consumer,27/09/24
+2941,Samira,Omar,Jowhar,Consumer,25/08/22
+2942,Fatima,Ismail,Hargeisa,Corporate,12/07/23
+2943,Yusuf,Hassan,Baidoa,Small Business,08/01/25
+2944,Sara,Adan,Borama,Small Business,09/10/23
+2945,Hassan,Omar,Borama,Consumer,13/09/24
+2946,Adam,Jama,Hargeisa,Small Business,30/03/24
+2947,Ali,Farah,Baidoa,Consumer,18/04/23
+2948,Nadia,Jama,Kismayo,Consumer,22/04/22
+2949,Hodan,Yusuf,Baidoa,Consumer,18/01/23
+2950,Fatima,Farah,Borama,Consumer,17/01/22
+2951,Yusuf,Nur,Baidoa,Small Business,08/05/23
+2952,Mohamed,Hassan,Jowhar,Consumer,14/07/24
+2953,Fatima,Ahmed,Bosaso,Consumer,27/04/22
+2954,Hassan,Nur,Mogadishu,Consumer,29/05/24
+2955,Yusuf,Abdi,Jowhar,Consumer,25/04/22
+2956,Adam,Ismail,Kismayo,Consumer,24/03/24
+2957,Amal,Hassan,Garowe,Consumer,06/10/23
+2958,Sara,Farah,Bosaso,Small Business,02/12/22
+2959,Yusuf,Farah,Mogadishu,Consumer,10/07/24
+2960,Ali,Mohamed,Garowe,Consumer,27/05/22
+2961,Khadra,Osman,Hargeisa,Consumer,02/05/22
+2962,Ahmed,Mohamed,Garowe,Small Business,22/03/22
+2963,Layla,Ibrahim,Bosaso,Consumer,16/11/23
+2964,Hassan,Mohamed,Baidoa,Consumer,24/10/23
+2965,Yusuf,Ali,Bosaso,Consumer,10/01/23
+2966,Nadia,Abdi,Jowhar,Consumer,04/03/22
+2967,Ali,Nur,Garowe,Consumer,19/05/23
+2968,Ahmed,Yusuf,Borama,Small Business,30/10/23
+2969,Maryan,Nur,Mogadishu,Consumer,25/03/23
+2970,Omar,Nur,Mogadishu,Consumer,17/05/24
+2971,Ayaan,Hassan,Garowe,Small Business,11/11/23
+2972,Ahmed,Farah,Mogadishu,Small Business,04/04/25
+2973,Fatima,Ibrahim,Borama,Consumer,06/04/23
+2974,Adam,Ibrahim,Bosaso,Consumer,04/04/23
+2975,Maryan,Yusuf,Mogadishu,Consumer,09/04/23
+2976,Ayaan,Abdi,Garowe,Consumer,30/06/24
+2977,Layla,Hassan,Kismayo,Small Business,14/01/23
+2978,Adam,Omar,Kismayo,Small Business,22/10/24
+2979,Yusuf,Jama,Hargeisa,Corporate,30/12/22
+2980,Ahmed,Mohamed,Jowhar,Consumer,13/03/22
+2981,Nadia,Jama,Mogadishu,Consumer,30/09/23
+2982,Amal,Jama,Jowhar,Consumer,08/04/25
+2983,Hodan,Ahmed,Bosaso,Small Business,03/12/22
+2984,Omar,Jama,Garowe,Consumer,14/07/22
+2985,Ibrahim,Ibrahim,Mogadishu,Consumer,08/10/24
+2986,Maryan,Mohamed,Baidoa,Small Business,15/10/23
+2987,Layla,Mohamed,Borama,Small Business,07/01/22
+2988,Maryan,Ali,Mogadishu,Small Business,23/06/24
+2989,Mohamed,Abdi,Mogadishu,Consumer,05/09/24
+2990,Fatima,Ahmed,Jowhar,Small Business,20/07/23
+2991,Ibrahim,Jama,Jowhar,Small Business,08/09/23
+2992,Fatima,Osman,Kismayo,Consumer,27/07/23
+2993,Layla,Omar,Borama,Consumer,22/08/23
+2994,Hodan,Nur,Garowe,Consumer,09/02/24
+2995,Ibrahim,Farah,Mogadishu,Corporate,30/08/22
+2996,Hodan,Ali,Kismayo,Consumer,08/01/25
+2997,Layla,Mohamed,Jowhar,Consumer,05/02/24
+2998,Amal,Mohamed,Hargeisa,Consumer,19/01/23
+2999,Fatima,Warsame,Borama,Small Business,26/01/23
+3000,Hodan,Ahmed,Kismayo,Consumer,14/06/24
