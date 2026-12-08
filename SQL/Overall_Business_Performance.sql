@@ -56,22 +56,6 @@ Select Count(*) From customer_orders; Select * From customer_orders;
 Select Count(*) From order_details; Select * From order_details;
 
 
-
--- SQL business analysis
-
--- The analysis will cover five areas:
-
--- Overall sales performance
-
--- Monthly revenue trends
-
--- Product and category performance
-
--- Customer behaviour and repeat purchases
-
--- Order status and payment analysis
-
-
 -- Query 1 - Overall business performance (KPIs)
 -- How is the e-commerce business performing overall?
 
@@ -202,11 +186,6 @@ GROUP BY
 ORDER BY TotalRevenue DESC
 LIMIT 5;
 
--- Business insights
--- Fashion dominates: Two of the top five products belong to Fashion.
--- Sneakers 4 leads: It generates the highest revenue at 80,318.95.
--- Beauty performs strongly: Two perfume products also feature in the top five.
--- Books have a presence: Data Analytics Book 1 ranks fifth.
 
 -- Query 5 – Revenue by city
 -- Which cities generate the highest revenue?
@@ -228,11 +207,6 @@ WHERE o.OrderStatus = 'Completed'
 GROUP BY c.City
 ORDER BY TotalRevenue DESC;
 
--- Key business insights
--- Jowhar leads revenue with 596,465.57.
--- Mogadishu ranks second with 576,487.35 and 511 orders.
--- Borama has the highest average revenue per order at 1,135.05.
--- Garowe has the lowest revenue among the eight cities.
 
 -- Query 6 - Payment method analysis
 SELECT
@@ -338,58 +312,20 @@ RevenueGrowth AS (
     SELECT
         RevenueMonth,
         Revenue,
-        LAG(Revenue) OVER (ORDER BY RevenueMonth) AS PreviousMonthRevenue
+        LAG(Revenue) OVER (ORDER BY RevenueMonth) AS Previous_Month_Revenue
     FROM MonthlyRevenue
 )
 SELECT
     RevenueMonth,
     ROUND(Revenue, 2) AS Revenue,
-    ROUND(PreviousMonthRevenue, 2) AS PreviousMonthRevenue,
+    ROUND(Previous_Month_Revenue, 2) AS Previous_Month_Revenue,
     ROUND(
-        (Revenue - PreviousMonthRevenue)
-        / NULLIF(PreviousMonthRevenue, 0) * 100,
+        (Revenue - Previous_Month_Revenue)
+        / NULLIF(Previous_Month_Revenue, 0) * 100,
         2
     ) AS MoM_Growth_Percentage
 FROM RevenueGrowth
 ORDER BY RevenueMonth;
-
--- Analysis period- Jan 2024 – Dec 2025
--- Total months- 24
--- Highest monthly revenue- October 2025
--- Highest revenue- 211,435.31
--- Lowest monthly revenue- February 2024
--- Lowest revenue- 157,816.84
-
--- Important business insights:
--- 1. October 2025 was the strongest month
--- Revenue reached 211,435.31, the highest monthly value in the dataset.
-
--- 2. February 2024 experienced a significant decline
--- Revenue dropped by 26.38% compared with January 2024.
-
--- 3. September 2024 showed strong growth
--- Revenue increased by 15.64% compared with August 2024.
-
--- 4. April 2025 performed well
--- Revenue grew by 13.09% compared with March 2025.
-
--- 5. December 2025 experienced a decline
--- Revenue decreased by 1.42% compared with November 2025.
-
-
-
--- Business insights
--- Strong completion rate: 87.96% of orders were completed.
--- Cancellation rate: 7.08% of orders were cancelled.
--- Return rate: 4.96% of orders were returned.
--- Opportunity: The business can investigate reasons for cancellations and returns to improve customer experience.
-
-
--- DROP TABLE IF EXISTS customers;
-
-
-
-
 
 
 
